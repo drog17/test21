@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Asana_font';
+  src:
+    url(./Asana_font-Regular.ttf) format('truetype'),
+    url(./Asana_font-Regular.otf) format('opentype');
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src:
+    url(./Montserrat-Regular.ttf) format('truetype');
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src:
+    url(./Montserrat-Bold.ttf) format('truetype');
+  font-weight: bold;
+  font-display: swap;
+}
+

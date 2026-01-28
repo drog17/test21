@@ -1,0 +1,2595 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asana</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/script.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-container">
+                <div class="container-logo">
+                    <img class="logo-image" alt="Логотип ASANA" src="./images/logotip.svg">
+                </div>
+                <nav class="navigation">
+                    <ul class="menu-list">
+                        <li class="menu-list-items">
+                            <button type="button" class="menu-button" aria-label="Открыть меню">
+                                <img class="icon menu-icon" src="./images/ticket 1.svg" alt="Меню">
+                            </button>
+                        </li>
+                        <li class="menu-list-items">
+                            <a class="menu-list-items-link" href="programma.html" target="_blank">
+                                Программа
+                            </a>
+                        </li>
+                        <li class="menu-list-items">
+                            <a class="menu-list-items-link" href="#place">
+                                Место
+                            </a>
+                        </li>
+                        <li class="menu-list-items">
+                            <a class="menu-list-items-link" href="#reviews">
+                                Отзывы
+                            </a>
+                        </li>
+                        <li class="menu-list-items">
+                            <a class="menu-list-items-link" href="#articles">
+                                Статьи
+                            </a>
+                        </li>
+                        <li class="menu-list-items">
+                            <a class="menu-list-items-link" href="#video">
+                                Видео
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button type="submit" class="basket-button">
+                    <img class="icon basket-icon" src="./images/ticket.svg" alt="Корзина">
+                    <div class="tooltip-block-tickets">
+                        <div class="type-tickets">
+                            <div class="tickets">
+                                <img class="tickets-image" src="./images/woman 1.svg">
+                                <p class="tickets-text"><span class="bold">Взрослый unity</span><br>1 шт. 2 500₽</p>
+                            </div>
+                            <div class="block-border"></div>
+                            <div class="tickets">
+                                <img class="tickets-image" src="./images/Group 18.svg">
+                                <p class="tickets-text"><span class="bold">Детский до 5 лет</span><br> 1 шт. 2 500₽</p>
+                            </div>
+                            <div class="block-border"></div>
+                        </div>
+                        <div class="container-amount">
+                            <p class="amount"><span class="right">Сумма:</span><span class="bold">5 000₽</span></p>
+                            <p class="amount"><span class="right">Сумма:</span><span class="bold">5 000₽</span></p>
+                        </div>
+                        <a class="tooltip-button" href="#">
+                            Посмотреть корзину
+                        </a>
+                    </div>
+                </button>
+            </div>
+            <div class="header-info">
+                <h1 class="header-heading">Встречай и провожай <br> лето на море в кругу <br> близких по духу людей</h1>
+                <div class="container-block">
+                    <div class="data-info">
+                        <img class="icon data-icon" src="./images/CalendarCheck.svg">
+                        <p class="data-text">11 - 17 июня | 18 - 24 июня | 24 - 30 августа | 31 августа - 6 сентября</p>
+                    </div>
+                    <div class="place-info">
+                        <img class="icon place-icon" src="./images/MapPin.svg">
+                        <p class="place-text">Побережье Черного моря</p>
+                    </div>
+                </div>
+                <div class="container-button">
+                    <a class="button-link" href="#tickets-block">
+                        <button class="button button info-button-basket">
+                            <img class=" iconbutton-image" src="./images/ticket.svg" alt="Корзина">
+                            <a class="button-link" href="#tickets-block">Билеты</a>
+                        </button>
+                    </a>
+                    <a class="button-link" href="#video">
+                        <button class="button info-button-video">
+                            <img class="icon button-image" src="./images/Video.svg" alt="Видео">
+                            <a class="button-link info-butten-text-video" href="#video">Видео</a>
+                        </button>
+                    </a>
+                </div>
+            </div>
+            <div class="more-info">
+                <a class="more-info-link" href="#Asana-Festival">
+                    <p class="more-info-text">Больше информации</p>
+                    <img class="more-info-image" src="./images/стрелка.svg" alt="Стрелка">
+                </a>
+            </div>
+            <div class="container-massenger">
+                <div class="icon-telegram">
+                    <img class="icon-massenger icon-telegram" alt="Телеграмм" src="./images/Telegram.svg">
+                    <p class="tooltip-text-left">Написать в telegram</p>
+                </div>
+                <div class="icon-whatsapp">
+                    <img class="icon-massenger icon-whatsapp" alt="Вотсапп" src="./images/Whatsapp.svg">
+                    <p class="tooltip-text-left">Написать в whatsapp</p>
+                </div>
+                <div class="icon-phone">
+                    <img class="icon-massenger icon-phone" alt="Телефон" src="./images/Phone.svg">
+                    <p class="tooltip-text-left">Позвонить по телефону</p>
+                </div>
+            </div>
+            <dialog class="dialog" id="dialog-id1">
+                <form method="dialog">
+                    <button class="close-button" type="submit" onclick="window['dialog-id1'].close()">
+                        <span class="visually-hidden">Закрыть окно</span>
+                    </button>
+                </form>
+                <div class="container-frame">
+                    <div class="frame26">
+                        <ul class="frame-list">
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="./programma.html" target="_blank">
+                                    Программа
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#place">
+                                    Место
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#reviews">
+                                    Отзывы
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#articles">
+                                    Статьи
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#video">
+                                    Видео
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="block-border"></div>
+                    <div class="frame">
+                        <ul class="frame-list">
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#gallery-block">
+                                    Фотографии
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#">
+                                    Волонтерам
+                                </a>
+                            </li>
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#">
+                                    Торговым точкам
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="block-border"></div>
+                    <div class="frame28">
+                        <ul class="frame-list">
+                            <li class="frame-list-item">
+                                <a class="frame-link" href="#tickets-block">
+                                    Билеты
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="frame29">
+                        <a class="contacts-mobile-link" href="tel:+7(918) 4-333-108">+7(918) 4-333-108</a>
+                        <a class="contacts-email-link" href="mail:pochta@asanafest.ru">pochta@asanafest.ru</a>
+                        <ul class="frame29-massenger-list-icon">
+                            <li class="frame29-list-item">
+                                <a class="frame29-link">
+                                    <img class="frame29-image" src="./images/Group 169.svg" alt="Вайбер">
+                                </a>
+                            </li>
+                            <li class="frame29-list-item">
+                                <a class="frame29-link" href="">
+                                    <img class="frame29-image" src="./images/Group 170.svg" alt="Телеграмм">
+                                </a>
+                            </li>
+                            <li class="frame29-list-item">
+                                <a class="frame29-link" href="">
+                                    <img class="frame29-image" src="./images/Group 171.svg" alt="Вотсапп">
+                                </a>
+                            </li>
+                            <li class="frame29-list-item">
+                                <a class="frame29-link" href="https://vk.com/asanafest" target="_blank">
+                                    <img class="frame29-image" src="./images/ВК.svg" alt="ВК">
+                                </a>
+                            </li>
+                            <li class="frame29-list-item">
+                                <a class="frame29-link" href="https://www.instagram.com/asanafest/" target="_blank">
+                                    <img class="frame29-image" src="./images/Group 92.svg" alt="Инстаграмм">
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </dialog>
+            <dialog class="mobile-menu-dialog" id="mobile-menu">
+                <div class="mobile-menu-content">
+                    <button class="mobile-menu-close" aria-label="Закрыть меню">
+                        ×
+                    </button>
+
+                    <nav class="mobile-menu-nav">
+                        <ul class="mobile-menu-list">
+                            <li>
+                                <a href="./programma.html" target="_blank"
+                                    onclick="document.getElementById('mobile-menu').close()">Программа</a>
+                            </li>
+                            <li>
+                                <a href="#place" onclick="document.getElementById('mobile-menu').close()">Место</a>
+                            </li>
+                            <li>
+                                <a href="#reviews" onclick="document.getElementById('mobile-menu').close()">Отзывы</a>
+                            </li>
+                            <li>
+                                <a href="#articles" onclick="document.getElementById('mobile-menu').close()">Статьи</a>
+                            </li>
+                            <li>
+                                <a href="#video" onclick="document.getElementById('mobile-menu').close()">Видео</a>
+                            </li>
+                            <li>
+                                <a href="#gallery-block"
+                                    onclick="document.getElementById('mobile-menu').close()">Фотографии</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="mobile-menu-bottom">
+                        <ul class="mobile-menu-bottom-list">
+                            <li>
+                                <a href="#" onclick="document.getElementById('mobile-menu').close()">Волонтёрам</a>
+                            </li>
+                            <li>
+                                <a href="#" onclick="document.getElementById('mobile-menu').close()">Торговым точкам</a>
+                            </li>
+                            <li>
+                                <a href="#tickets-block"
+                                    onclick="document.getElementById('mobile-menu').close()">Билеты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="Asana-Festival" id="Asana-Festival">
+                <h2 class="title-block-site Asana-Festival-title">Asana Festival</h2>
+                <p class="text-AsanaFestival">Это фестивали телесных и психологических практик, йоги, музыки и
+                    творчества,
+                    которые проводятся с 2017 года</p>
+                <div class="container-card-AF">
+                    <div class="card-AsanaFestival ifyou">
+                        <div class="card-block-text-AF" ifyou>
+                            <h3 class="title-card-AF title-ifyou">Если вы</h3>
+                            <ul class="card-list-AF card-list-ifyou">
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Хотите хорошо отдохнуть и
+                                    перезагрузиться, зарядиться энергией</li>
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Любите телесные, творческие и
+                                    психологические практики, или хотите попробовать что это такое</li>
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Хотите обрести новых друзей</li>
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Любите живую музыку и звучание
+                                    инструментов разных народов мира</li>
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Хотите лучше понять себя, ощутить
+                                    кто
+                                    вы есть на самом деле</li>
+                                <li class="card-list-item-AF card-list-item-AF-ifyou">Или просто целую неделю радоваться
+                                    жизни не думая о делах</li>
+                            </ul>
+                        </div>
+                        <div class="slideshow">
+                            <div class="slideshow-item">
+                                <img src="./images/Фото.png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (1).png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (2).png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="punktir-line-right"></div>
+                    <div class="card-AsanaFestival characteristics">
+                        <div class="slideshow">
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (1).png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (2).png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото.png">
+                            </div>
+                        </div>
+                        <div class="card-block-text-AF">
+                            <h3 class="title-card-AF title-characteristics">Тогда вас ждут</h3>
+                            <ul class="card-list-AF card-list-characteristics">
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame16.svg">
+                                    <p>профессиональных ведущих и разнообразных направлений практик без шизотерики</p>
+                                </li>
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame 17.svg">
+                                    <p>часов занятий</p>
+                                </li>
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame 18.svg">
+                                    <p>гостей</p>
+                                </li>
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame (3).svg">
+                                    <p>Концерты каждый вечер</p>
+                                </li>
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame (1).svg">
+                                    <p>Ярмарка редких товаров</p>
+                                </li>
+                                <li class="card-list-item-AF card-list-item-AF-characteristics">
+                                    <img class="card-characteristics-icon" src="./images/Frame (2).svg">
+                                    <p>Атмосфера дружного</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="punktir-line-left"></div>
+                    <div class="card-AsanaFestival about">
+                        <div class="card-block-text-AF">
+                            <h3 class="title-card-AF title-about">Asana Festival — это пространство доверия и дружбы, в
+                                котором наполняется сердце</h3>
+                            <ul class="card-list-AF card-list-about">
+                                <li class="card-list-item-AF">Это ежегодное мероприятие, которое создаётся дружной
+                                    командой
+                                    уже на протяжении 10 лет. Здесь потрясающе чистая природа, красивые люди и полезная
+                                    еда
+                                </li>
+                                <li class="card-list-item-AF">Здесь улыбаются даже самые серьёзные, плачут даже самые
+                                    железные, расслабляются даже самые напряжённые, начинают чувствовать даже самые
+                                    нечувствительные. Здесь выплывают из депрессий и хронической усталости </li>
+                                <li class="card-list-item-AF"><span class="bold-AF">Для души это праздник, а для тела —
+                                        много качественного движения на свежем воздухе</span></li>
+                            </ul>
+                        </div>
+                        <div class="slideshow">
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (2).png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото.png">
+                            </div>
+                            <div class="slideshow-item">
+                                <img src="./images/Фото (1).png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="banner-waitforyou-section">
+                <h4 class="heading-banner">Единственная причина Фестиваля Асана - это ты, и он <span
+                        class="bg-wait">ждет
+                        тебя!</span></h4>
+            </section>
+
+            <section class="place" id="place">
+                <h2 class="title-block-site place-title">
+                    Место
+                </h2>
+                <div class="places-info">
+                    <div class="place-info">
+                        <img class="img-place" src="./images/MapPinLine.svg" alt="">
+                        <p class="text-info">Краснодарский край</p>
+                    </div>
+                    <div class="place-info">
+                        <img class="img-place"
+                            src="./images/sail-ship--travel-boat-transportation-transport-ocean-ship-sea-water.svg"
+                            alt="">
+                        <p class="text-info">Побережье Черного моря</p>
+                    </div>
+                    <div class="place-info">
+                        <img class="img-place" src="./images/Park.svg" alt="">
+                        <p class="text-info">Недалеко от с. Прасковеевка</p>
+                    </div>
+                </div>
+
+                <div class="buttons-places">
+                    <button class="button-place left-border button-place-basic active">Основное</button>
+                    <button class="button-place button-place-placement">Размещение</button>
+                    <button class="button-place right-border button-place-how-to">Как добраться</button>
+                </div>
+
+                <!-- Основное -->
+                <div class="section-content-places-block section-content-basic active">
+                    <div class="gallery-sliders-place">
+                        <div class="main-slider-place">
+                            <img class="img-slider-place main-img" src="./images/Mask group (1).png" alt="">
+                        </div>
+                        <div class="order-sliders-place">
+                            <div class="order-slider-place thumbnail" data-index="1">
+                                <img class="img-slider-place" src="./images/Mask group (2).png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="2">
+                                <img class="img-slider-place" src="./images/image 5.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="3">
+                                <img class="img-slider-place" src="./images/image 6.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="4">
+                                <img class="img-slider-place" src="./images/image 7.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-part-place">
+                        <div class="section-content-places-block-list-carousel">
+                            <button class="button-list-carousel btn-carousel-prev" aria-label="Предыдущий"></button>
+                            <div class="carousel-track">
+                                <button class="list-carousel-item list-carousel-item-hotel carousel-item active"
+                                    data-type="Гостиница">
+                                    <img class="img-carousel" src="./images/hotel.png" alt="">
+                                    <p class="text-carousel">Гостиница</p>
+                                </button>
+                                <button class="list-carousel-item carousel-item" data-type="Корпус">
+                                    <img class="img-carousel" src="./images/Frame (5).svg" alt="">
+                                    <p class="text-carousel">Корпус</p>
+                                </button>
+                                <button class="list-carousel-item carousel-item" data-type="Домик">
+                                    <img class="img-carousel" src="./images/Frame (6).svg" alt="">
+                                    <p class="text-carousel">Домик</p>
+                                </button>
+                            </div>
+                            <button class="button-list-carousel btn-carousel-next" aria-label="Следующий"></button>
+                        </div>
+
+                        <div class="section-content-places-block-list" class="carousel-description">
+                            <ul class="list-places-block">
+                                <li class="places-block-item">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                    eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur... <a class="places-block-item-link" href="">подробнее →</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Размещение -->
+                <div class="section-content-places-block section-content-placement">
+                    <div class="gallery-sliders-place">
+                        <div class="main-slider-place">
+                            <img class="img-slider-place main-img" src="./images/Mask group (1).png" alt="">
+                        </div>
+                        <div class="order-sliders-place">
+                            <div class="order-slider-place thumbnail" data-index="1">
+                                <img class="img-slider-place" src="./images/Mask group (2).png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="2">
+                                <img class="img-slider-place" src="./images/image 5.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="3">
+                                <img class="img-slider-place" src="./images/image 6.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="4">
+                                <img class="img-slider-place" src="./images/image 7.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-part-place">
+                        <div class="section-content-places-block-list-carousel">
+                            <button class="button-list-carousel btn-carousel-prev" aria-label="Предыдущий"></button>
+                            <div class="carousel-track">
+                                <div class="list-carousel-item carousel-item" data-type="Гостиница">
+                                    <img class="img-carousel" src="./images/Frame (4).svg" alt="">
+                                    <p class="text-carousel">Гостиница</p>
+                                </div>
+                                <div class="list-carousel-item carousel-item" data-type="Корпус">
+                                    <img class="img-carousel" src="./images/Frame (5).svg" alt="">
+                                    <p class="text-carousel">Корпус</p>
+                                </div>
+                                <div class="list-carousel-item carousel-item" data-type="Домик">
+                                    <img class="img-carousel" src="./images/Frame (6).svg" alt="">
+                                    <p class="text-carousel">Домик</p>
+                                </div>
+                            </div>
+                            <button class="button-list-carousel btn-carousel-next" aria-label="Следующий"></button>
+                        </div>
+
+                        <div class="section-content-places-block-list" class="carousel-description">
+                            <ul class="list-places-block">
+                                <li class="places-block-item">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                    eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur... <a class="places-block-item-link" href="">подробнее →</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Как добраться -->
+                <div class="section-content-places-block section-content-howto">
+                    <div class="gallery-sliders-place">
+                        <div class="main-slider-place">
+                            <img class="img-slider-place main-img" src="./images/Mask group (1).png" alt="">
+                        </div>
+                        <div class="order-sliders-place">
+                            <div class="order-slider-place thumbnail" data-index="1">
+                                <img class="img-slider-place" src="./images/Mask group (2).png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="2">
+                                <img class="img-slider-place" src="./images/image 5.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="3">
+                                <img class="img-slider-place" src="./images/image 6.png" alt="">
+                            </div>
+                            <div class="order-slider-place thumbnail" data-index="4">
+                                <img class="img-slider-place" src="./images/image 7.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-part-place">
+                        <div class="section-content-places-block-list-carousel">
+                            <button class="button-list-carousel btn-carousel-prev" aria-label="Предыдущий"></button>
+                            <div class="carousel-track">
+                                <div class="list-carousel-item carousel-item" data-type="Гостиница">
+                                    <img class="img-carousel" src="./images/Frame (4).svg" alt="">
+                                    <p class="text-carousel">Гостиница</p>
+                                </div>
+                                <div class="list-carousel-item carousel-item" data-type="Корпус">
+                                    <img class="img-carousel" src="./images/Frame (5).svg" alt="">
+                                    <p class="text-carousel">Корпус</p>
+                                </div>
+                                <div class="list-carousel-item carousel-item" data-type="Домик">
+                                    <img class="img-carousel" src="./images/Frame (6).svg" alt="">
+                                    <p class="text-carousel">Домик</p>
+                                </div>
+                            </div>
+                            <button class="button-list-carousel btn-carousel-next" aria-label="Следующий"></button>
+                        </div>
+
+                        <div class="section-content-places-block-list" class="carousel-description">
+                            <ul class="list-places-block">
+                                <li class="places-block-item">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                    eiusmod
+                                    tempor incididunt ut labore et dolore magna aliqua.
+                                </li>
+                                <li class="places-block-item">
+                                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                                    ex ea
+                                    commodo consequat.
+                                </li>
+                                <li class="places-block-item">
+                                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                                    fugiat
+                                    nulla pariatur... <a class="places-block-item-link" href="">подробнее →</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Буллеты для слайдера -->
+                <div class="controls-slider-place">
+                    <button class="button-radio-slider-place active" data-index="0" aria-label="Слайд 1"></button>
+                    <button class="button-radio-slider-place" data-index="1" aria-label="Слайд 2"></button>
+                    <button class="button-radio-slider-place" data-index="2" aria-label="Слайд 3"></button>
+                    <button class="button-radio-slider-place" data-index="3" aria-label="Слайд 4"></button>
+                    <button class="button-radio-slider-place" data-index="4" aria-label="Слайд 5"></button>
+                </div>
+            </section>
+
+            <section class="events">
+                <h3 class="title-block-site events-title">События</h3>
+                <form class="events-form">
+                    <select class="events-select" id="events-select">
+                        <option value="">Все фестивали</option>
+                        <option value="3">Фестиваль 3</option>
+                        <option value="4">Фестиваль 4</option>
+                        <option value="5">Фестиваль 5</option>
+                    </select>
+                </form>
+                <!--Слайдер Slick-->
+                <div class=wrapper>
+                    <div class="slider-events">
+                        <div class="slider_item" data-quantity="3">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (24).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="4">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (23).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="3">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (26).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">О дыхальных практиках в йоге – что такое
+                                            пранаяма?
+                                        </h4>
+                                        <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли
+                                            помните. Мы напомним вам. Это был вдох....</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="5">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (27).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="4">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (25).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="3">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (24).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="4">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (23).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="3">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (26).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">О дыхальных практиках в йоге – что такое
+                                            пранаяма?
+                                        </h4>
+                                        <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли
+                                            помните. Мы напомним вам. Это был вдох....</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="5">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (27).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="4">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (25).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="5">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (25).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item" data-quantity="5">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (24).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-button-articles">
+                    <a class="button-events-link" href="blog.html" target="_blank">
+                        <button class="button button-events ">Все события</button>
+                    </a>
+                </div>
+            </section>
+
+            <section class="teachers">
+                <h3 class="title-block-site teachers-title">Преподаватели</h3>
+
+                <div class="filters">
+                    <div class="select-wrapper">
+                        <select id="festival">
+                            <option value="all">Все фестивали</option>
+                            <option value="asanafest">Asanafest 2025</option>
+                            <option value="turkey">Йога-тур Турция</option>
+                            <option value="crimea">Фестиваль в Крыму</option>
+                        </select>
+                    </div>
+                    <div class="select-wrapper">
+                        <select id="direction">
+                            <option value="all">Все направления</option>
+                            <option value="hatha">Хатха-йога</option>
+                            <option value="ashtanga">Аштанга</option>
+                            <option value="nidra">Йога-нидра</option>
+                            <option value="pranayama">Пранаяма</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Основная карточка преподавателя -->
+                <div class="main-card" id="mainCard">
+                    <img src="./images/Mask group (28).png" alt="Сергей Чернов" class="main-photo" id="mainPhoto">
+                    <div class="main-info">
+                        <div class="main-data-teachers">
+                            <div class="main-data">
+                                <h2 class="main-name" id="mainName">Сергей Чернов</h2>
+                                <p class="main-system" id="mainSystem">SLAVYOGA SYSTEM</p>
+                            </div>
+                            <button class="button-link-card">Программа PRO</button>
+                        </div>
+                        <p class="main-text" id="mainText">
+                            Опыт практики с 2005 года, опыт преподавания с 2007 года. Высшее медицинское образование,
+                            компетенция в сфере психологии и психотерапии. Начал свой путь йоги с многолетней практики
+                            по
+                            методике YOGA23 Андрея Сидерского, затем, знакомясь с различными школами, стилями и
+                            направлениями, на основе личного опыта.
+                        </p>
+                        <p class="main-text" id="mainText">
+                            Опыт практики с 2005 года, опыт преподавания с 2007 года. Высшее медицинское образование,
+                            компетенция в сфере психологии и психотерапии. Начал свой путь йоги с многолетней практики
+                            по
+                            методике YOGA23 Андрея Сидерского, затем, знакомясь с различными школами, стилями и
+                            направлениями, на основе личного опыта.
+                            <a href="#" class="more-link">подробнее →</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Слайдер с карточками преподавателей -->
+                <div class="slider-container-teachers">
+                    <button class="slick-arrow slick-prev" id="prevBtn" aria-label="Предыдущий">&nbsp;</button>
+
+                    <div class="slider-wrapper">
+                        <div class="slider-track" id="sliderTrack">
+                            <!-- Карточки преподавателей с атрибутами для фильтрации -->
+                            <div class="teacher-slide active" data-id="1" data-festival="asanafest,crimea"
+                                data-direction="hatha,ashtanga">
+                                <img src="./images/Untitled-1 5.png" class="teacher-img" alt="Сергей Чернов">
+                                <div class="teacher-name">Сергей <br> Чернов</div>
+                            </div>
+                            <div class="teacher-slide" data-id="2" data-festival="turkey,crimea" data-direction="nidra">
+                                <img src="./images/image 5 (1).png" class="teacher-img" alt="Татьяна Иларionова">
+                                <div class="teacher-name">Татьяна <br> Илариonова</div>
+                            </div>
+                            <div class="teacher-slide" data-id="3" data-festival="asanafest" data-direction="hatha">
+                                <img src="./images/image 6 (1).png" class="teacher-img" alt="Александра Цинк">
+                                <div class="teacher-name">Александра <br> Цинк</div>
+                            </div>
+                            <div class="teacher-slide" data-id="4" data-festival="all"
+                                data-direction="pranayama,ashtanga">
+                                <img src="./images/image 7 (1).png" class="teacher-img" alt="Михаил Константинов">
+                                <div class="teacher-name">Михаил <br> Константинов</div>
+                            </div>
+                            <div class="teacher-slide" data-id="5" data-festival="turkey" data-direction="nidra,hatha">
+                                <img src="./images/image 8.png" class="teacher-img" alt="Людмила Гершенштейн">
+                                <div class="teacher-name">Людмила <br> Гершенштейн</div>
+                            </div>
+                            <div class="teacher-slide" data-id="6" data-festival="asanafest,turkey"
+                                data-direction="hatha">
+                                <img src="./images/image 9.png" class="teacher-img" alt="Алёна Тихонова">
+                                <div class="teacher-name">Алёна <br> Тихонова</div>
+                            </div>
+                            <div class="teacher-slide" data-id="7" data-festival="crimea" data-direction="ashtanga">
+                                <img src="./images/image 10.png" class="teacher-img" alt="Наталья Алаева">
+                                <div class="teacher-name">Наталья <br> Алаева</div>
+                            </div>
+                            <div class="teacher-slide" data-id="8" data-festival="asanafest" data-direction="pranayama">
+                                <img src="./images/image 11.png" class="teacher-img" alt="Гван Саптус">
+                                <div class="teacher-name">Гван <br> Саптус</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slick-arrow slick-next" id="nextBtn" aria-label="Следующий">&nbsp;</button>
+
+                    <!-- Буллиты -->
+                    <div class="dots" id="dots"></div>
+                </div>
+            </section>
+
+            <section class="video" id="video">
+                <h3 class="title-block-site video-title">Видео</h3>
+                <div class="video-block">
+                    <!-- Основное видео -->
+                    <div class="main-video" id="mainVideo">
+                        <video id="mainVideoElement" poster="./images/Mask group (29).png" muted playsinline
+                            width="680px" height="420px" preload="metadata">
+                            <source src="./images/videoplayer.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="custom-play-button" id="customPlayButton">
+                            <svg width="60" height="60" viewBox="0 0 100 100" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="50" fill="#9B06FE" />
+                                <!-- Play треугольник -->
+                                <polygon class="play-icon" points="40,30 40,70 70,50" fill="white" />
+                                <!-- Pause две полоски -->
+                                <g class="pause-icon">
+                                    <rect x="35" y="30" width="12" height="40" fill="white" />
+                                    <rect x="53" y="30" width="12" height="40" fill="white" />
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Плейлист с прокруткой -->
+                    <div class="playlist-container">
+                        <div class="playlist" id="playlist">
+                            <!-- Каждый playlist-item теперь имеет data-poster для постера -->
+                            <div class="playlist-item active" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/mask group (29).png">
+                                <img src="./images/Фото (7).png" alt="">
+                                <div class="title">Приветствие организаторов</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (8).png">
+                                <img src="./images/Фото (8).png" alt="">
+                                <div class="title">Презентация Asanafest</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (9).png">
+                                <img src="./images/Фото (9).png" alt="">
+                                <div class="title">Впечатления участников</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (10).png">
+                                <img src="./images/Фото (10).png" alt="">
+                                <div class="title">Различные виды йоги</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (11).png">
+                                <img src="./images/Фото (11).png" alt="">
+                                <div class="title">Приглашение всех преподавателей</div>
+                            </div>
+                            <!-- Повторяющиеся элементы для демонстрации длинного списка -->
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (8).png">
+                                <img src="./images/Фото (8).png" alt="">
+                                <div class="title">Презентация Asanafest</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (9).png">
+                                <img src="./images/Фото (9).png" alt="">
+                                <div class="title">Впечатления участников</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (10).png">
+                                <img src="./images/Фото (10).png" alt="">
+                                <div class="title">Различные виды йоги</div>
+                            </div>
+                            <div class="playlist-item" data-video="./images/videoplayer.mp4"
+                                data-poster="./images/Фото (11).png">
+                                <img src="./images/Фото (11).png" alt="">
+                                <div class="title">Приглашение всех преподавателей</div>
+                            </div>
+                        </div>
+
+                        <!-- Новый кастомный скроллбар справа -->
+                        <div class="custom-scrollbar">
+                            <div class="scrollbar-track">
+                                <div class="scrollbar-thumb" id="scrollbarThumb"></div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+
+            <section class="gallery-block" id="gallery-block">
+                <h3 class="title-block-site gallery-block-title">Фотографии</h3>
+                <div class="container-gallery">
+                    <div class="gallery-item image-item1">
+                        <img class="image-gallery gallery-img" src="./images/image-item1.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item2">
+                        <img class="image-gallery gallery-img" src="./images/image-item2.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item3">
+                        <img class="image-gallery gallery-img" src="./images/image-item3.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item4">
+                        <img class="image-gallery gallery-img" src="./images/image-item4.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item5">
+                        <img class="image-gallery gallery-img" src="./images/image-item5.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item6">
+                        <img class="image-gallery gallery-img" src="./images/image-item6.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item7">
+                        <img class="image-gallery gallery-img" src="./images/image-item7.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item8">
+                        <img class="image-gallery gallery-img" src="./images/image-item8.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item9">
+                        <img class="image-gallery gallery-img" src="./images/image-item9.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item10">
+                        <img class="image-gallery gallery-img" src="./images/image-item10.png" alt="">
+                    </div>
+                </div>
+                <button class="button button-gallery" id="galleryBtn">смотреть еще</button>
+                <div class=".container-gallery container-gallery-continuation" id="extraGallery1">
+                    <div class="gallery-item image-item11">
+                        <img class="image-gallery gallery-img" src="./images/image-item1.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item12">
+                        <img class="image-gallery gallery-img" src="./images/image-item2.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item13">
+                        <img class="image-gallery gallery-img" src="./images/image-item3.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item14">
+                        <img class="image-gallery gallery-img" src="./images/image-item4.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item15">
+                        <img class="image-gallery gallery-img" src="./images/image-item5.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item16">
+                        <img class="image-gallery gallery-img" src="./images/image-item6.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item17">
+                        <img class="image-gallery gallery-img" src="./images/image-item7.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item18">
+                        <img class="image-gallery gallery-img" src="./images/image-item8.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item19">
+                        <img class="image-gallery gallery-img" src="./images/image-item9.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item20">
+                        <img class="image-gallery gallery-img" src="./images/image-item10.png" alt="">
+                    </div>
+                </div>
+                <div class=".container-gallery container-gallery-continuation" id="extraGallery2">
+                    <div class="gallery-item image-item11">
+                        <img class="image-gallery gallery-img" src="./images/image-item1.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item12">
+                        <img class="image-gallery gallery-img" src="./images/image-item2.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item13">
+                        <img class="image-gallery gallery-img" src="./images/image-item3.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item14">
+                        <img class="image-gallery gallery-img" src="./images/image-item4.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item15">
+                        <img class="image-gallery gallery-img" src="./images/image-item5.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item16">
+                        <img class="image-gallery gallery-img" src="./images/image-item6.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item17">
+                        <img class="image-gallery gallery-img" src="./images/image-item7.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item18">
+                        <img class="image-gallery gallery-img" src="./images/image-item8.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item19">
+                        <img class="image-gallery gallery-img" src="./images/image-item9.png" alt="">
+                    </div>
+                    <div class="gallery-item image-item20">
+                        <img class="image-gallery gallery-img" src="./images/image-item10.png" alt="">
+                    </div>
+                </div>
+                <img class="smoke-bottom" src="./images/Smoke 4 (3).png" alt="Облака">
+                <div id="lightbox" class="lightbox">
+                    <span class="lightbox-close">&times;</span>
+                    <button class="lightbox-prev" aria-label="Предыдущее фото">&#10094;</button>
+                    <button class="lightbox-next" aria-label="Следующее фото">&#10095;</button>
+                    <img id="lightbox-img" class="lightbox-img" src="" alt="Увеличенное фото">
+                </div>
+            </section>
+
+            <section class="reviews" id="reviews">
+                <h3 class="title-block-site reviews-title">Отзывы</h3>
+                <div class="wrapper-slider-video">
+                    <div class="slider-video">
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Mask group (22).png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Layer-15 1.png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Layer-15 1 (1).png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Mask group (22).png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Layer-15 1.png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                        <div class="slider-video_item">
+                            <video class="slider-video-reviews" muted playsinline poster="./images/Layer-15 1 (1).png"
+                                preload="none">
+                                <source src="./images/videoplayer.mp4" type="video/mp4">
+                            </video>
+                            <p class="slider-video-text">Отзыв Татьяны Илларионовой</p>
+                        </div>
+                    </div>
+                    <!-- Кастомная кнопка Play/Pause для центрального видео -->
+                    <div class="custom-play-button" id="customPlayButton-video-slider">
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#9B06FE" />
+                            <!-- Play треугольник (по умолчанию) -->
+                            <polygon class="play-icon-video-slider" points="40,30 40,70 70,50" fill="white" />
+                            <!-- Pause две полоски (скрыты изначально) -->
+                            <g class="pause-icon-video-slider" style="display: none;">
+                                <rect x="35" y="30" width="12" height="40" fill="white" />
+                                <rect x="53" y="30" width="12" height="40" fill="white" />
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="slide-wrapper-reviews">
+                    <div class="slider-reviews">
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                За все свои 24 года жизни я ни разу не чувствовал на столько приближенным к самому себе,
+                                открытым к миру и к людям, как на Asanafest.<br>
+                                Я впервые сам для себя и для других увидел настоящего себя.<br>
+                                Не знаю почему так получилось но когда я ездил первый раз в 2020 году, было очень круто
+                                и
+                                мне очень понравилось но тогда я не освоил этот дзен, в этом году на фестивале во мне
+                                как
+                                будто переключатель переключил и сложили какую то бетонную стену, такого состояния я еще
+                                не
+                                испытывал в общем.
+                            </p>
+                            <p class="testimonial-card-text">
+                                Все время пока я был на фесте я находился в нереальной нирване, в ясности ума, которые
+                                никогда еще не испытывал. Я открыл себя как книгу которая долго пылилась на полке, вроде
+                                знаешь название и примерно знаешь о чем эта книга но все никак не прочтешь полностью. И
+                                вот
+                                ты ее открываешь и то что ты читал эту книгу, и собиралось, читаешь и дальше потому что
+                                как
+                                и любая книга, затягивает пока не прочтешь до конца, но у этой книги нет конца. И это
+                                очень
+                                круто.
+                            </p>
+                            <p class="testimonial-card-text">
+                                Я открыл для себя новый мир, и новую жизнь в себе. Спасибо за это.
+                            </p>
+                            <p class="testimonial-card-text">
+                                А сколько обретенных людей в эстетике... во всем этом фесте больше жизни чем в огромном
+                                мегаполисе.
+                            </p>
+                            <p class="testimonial-card-text">
+                                И как бы банально это не звучало но это были одни из самых лучших дней в моей жизни,
+                                причем
+                                это благодаря и самому фесту и людям которые там присутствовали, и обретенные практики и
+                                в
+                                целом атмосфера пропитанная какой то нереальной энергией частичку которой я забрал с
+                                собой.
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                <strong>viktoria_limonchella</strong> Впервые за 5 лет фестиваля @asanafest спустися и в
+                                нашей жизни!
+                            </p>
+                            <p class="testimonial-card-text">
+                                ...Практики глубокой отстройки тела, невероятно красивый и, по-своему, трудный танец
+                                Шивы,
+                                мощная медитативная практика с гонгами, мастер-классы по игре на джембе, раскрепощающие
+                                сеансы экстатического танца и невероятное ощущение одухотворения и очищения, церемония
+                                очищения с настоящими ритуалами в банке на берегу моря...<br>
+                                Ярмарка диковинных вещей и украшений, детские квесты, театральные импровизации, телесные
+                                перкуссии...<br>
+                                Огромный торт для всех в завершение фестиваля...
+                            </p>
+                            <p class="testimonial-card-text">
+                                ...Все организовано с теплом и заботой, и это чувствуется с первых мгновений, еще тогда,
+                                как
+                                только открываешь страницу Инстаграм, потом звонишь по телефону, и потом уже приезжаешь
+                                и
+                                живешь... Общаешься и взаимодействуешь...
+                            </p>
+                            <p class="testimonial-card-text">
+                                В этом году место выбрано прекрасное, все в нем есть: и море, и сосны, и красивое
+                                выражение.
+                                Не место красит человека, а человек место!<br>
+                                Я это к тому, что фестиваль делает люди, которые нам по душе, мы с @lamekill это поняли,
+                                окунувшись в атмосферу благости, и хотим в следующем году приехать не просто в гости, а
+                                даже
+                                стать частью организационного процесса.
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                <strong>vika_om</strong> Закончился невероятно крутой фестиваль @asanafest и он
+                                превзошел
+                                все мои ожидания! ❤️❤️❤️<br>
+                                Если честно, я ехала хорошенько позаниматься йогой и получить мотивацию углубиться в
+                                практике ❤️ Я и не представляла, какое волшебство творится на этом фестивале 😍 Описать
+                                это
+                                словами сложно, особенно тем, кто там не был. Это было погружение вглубь себя, в свою
+                                суть
+                                ❤️ Я очень рада, что мы приняли решение приехать, и что не смотря на сложную ситуацию в
+                                мире, фестиваль состоялся<br>
+                                Благодарю организаторов, волонтеров, музыкантов и всех участников фестиваля за
+                                проделанную
+                                работу за благостное энергополе, которые мы вместе создали 🌟 Благодарю всех
+                                преподавателей,
+                                это был уникальный состав, где каждый прекрасен по-своему. Все, к кому я попала,
+                                поделились
+                                полезнейшей информацией и посетили зерна для дальнейшей практики.<br>
+                                Отдельное спасибо @asanafest за то, что создали на фестивале невероятную атмосферу игры
+                                и
+                                свободы ❤️ Не дали дисциплинированным йогам заскучать, отвлекая их от практик,
+                                периодически
+                                вызывая истерический смех 😄😄😄<br>
+                                Было полное ощущение, что я попала в детство. Но не в одно, а все участники фестиваля,
+                                не
+                                зависимо от реального возраста. И с каждым днем все больше погружались в это детское
+                                (беззаботное), но все же взрослое - это большие дети. И что именно детской
+                                непосредственности и открытости нам часто не хватает для счастья и гармоничной
+                                жизни.<br>
+                                Я получила мощный толчок вперед, уверена, что накопленный нам потенциал пойдёт на благие
+                                дела 🌟<br>
+                                До следующего года @asanafest, обязательно привезу с собой друзей ❤️❤️
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                За все свои 24 года жизни я ни разу не чувствовал на столько приближенным к самому себе,
+                                открытым к миру и к людям, как на Asanafest.<br>
+                                Я впервые сам для себя и для других увидел настоящего себя.<br>
+                                Не знаю почему так получилось но когда я ездил первый раз в 2020 году, было очень круто
+                                и
+                                мне очень понравилось но тогда я не освоил этот дзен, в этом году на фестивале во мне
+                                как
+                                будто переключатель переключил и сложили какую то бетонную стену, такого состояния я еще
+                                не
+                                испытывал в общем.
+                            </p>
+                            <p class="testimonial-card-text">
+                                Все время пока я был на фесте я находился в нереальной нирване, в ясности ума, которые
+                                никогда еще не испытывал. Я открыл себя как книгу которая долго пылилась на полке, вроде
+                                знаешь название и примерно знаешь о чем эта книга но все никак не прочтешь полностью. И
+                                вот
+                                ты ее открываешь и то что ты читал эту книгу, и собиралось, читаешь и дальше потому что
+                                как
+                                и любая книга, затягивает пока не прочтешь до конца, но у этой книги нет конца. И это
+                                очень
+                                круто.
+                            </p>
+                            <p class="testimonial-card-text">
+                                Я открыл для себя новый мир, и новую жизнь в себе. Спасибо за это.
+                            </p>
+                            <p class="testimonial-card-text">
+                                А сколько обретенных людей в эстетике... во всем этом фесте больше жизни чем в огромном
+                                мегаполисе.
+                            </p>
+                            <p class="testimonial-card-text">
+                                И как бы банально это не звучало но это были одни из самых лучших дней в моей жизни,
+                                причем
+                                это благодаря и самому фесту и людям которые там присутствовали, и обретенные практики и
+                                в
+                                целом атмосфера пропитанная какой то нереальной энергией частичку которой я забрал с
+                                собой.
+                            </p>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                <strong>viktoria_limonchella</strong> Впервые за 5 лет фестиваля @asanafest спустися и в
+                                нашей жизни!
+                            </p>
+                            <p class="testimonial-card-text">
+                                ...Практики глубокой отстройки тела, невероятно красивый и, по-своему, трудный танец
+                                Шивы,
+                                мощная медитативная практика с гонгами, мастер-классы по игре на джембе, раскрепощающие
+                                сеансы экстатического танца и невероятное ощущение одухотворения и очищения, церемония
+                                очищения с настоящими ритуалами в банке на берегу моря...<br>
+                                Ярмарка диковинных вещей и украшений, детские квесты, театральные импровизации, телесные
+                                перкуссии...<br>
+                                Огромный торт для всех в завершение фестиваля...
+                            </p>
+                            <p class="testimonial-card-text">
+                                ...Все организовано с теплом и заботой, и это чувствуется с первых мгновений, еще тогда,
+                                как
+                                только открываешь страницу Инстаграм, потом звонишь по телефону, и потом уже приезжаешь
+                                и
+                                живешь... Общаешься и взаимодействуешь...
+                            </p>
+                            <p class="testimonial-card-text">
+                                В этом году место выбрано прекрасное, все в нем есть: и море, и сосны, и красивое
+                                выражение.
+                                Не место красит человека, а человек место!<br>
+                                Я это к тому, что фестиваль делает люди, которые нам по душе, мы с @lamekill это поняли,
+                                окунувшись в атмосферу благости, и хотим в следующем году приехать не просто в гости, а
+                                даже
+                                стать частью организационного процесса.
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <p class="testimonial-card-text">
+                                <strong>vika_om</strong> Закончился невероятно крутой фестиваль @asanafest и он
+                                превзошел
+                                все мои ожидания! ❤️❤️❤️<br>
+                                Если честно, я ехала хорошенько позаниматься йогой и получить мотивацию углубиться в
+                                практике ❤️ Я и не представляла, какое волшебство творится на этом фестивале 😍 Описать
+                                это
+                                словами сложно, особенно тем, кто там не был. Это было погружение вглубь себя, в свою
+                                суть
+                                ❤️ Я очень рада, что мы приняли решение приехать, и что не смотря на сложную ситуацию в
+                                мире, фестиваль состоялся<br>
+                                Благодарю организаторов, волонтеров, музыкантов и всех участников фестиваля за
+                                проделанную
+                                работу за благостное энергополе, которые мы вместе создали 🌟 Благодарю всех
+                                преподавателей,
+                                это был уникальный состав, где каждый прекрасен по-своему. Все, к кому я попала,
+                                поделились
+                                полезнейшей информацией и посетили зерна для дальнейшей практики.<br>
+                                Отдельное спасибо @asanafest за то, что создали на фестивале невероятную атмосферу игры
+                                и
+                                свободы ❤️ Не дали дисциплинированным йогам заскучать, отвлекая их от практик,
+                                периодически
+                                вызывая истерический смех 😄😄😄<br>
+                                Было полное ощущение, что я попала в детство. Но не в одно, а все участники фестиваля,
+                                не
+                                зависимо от реального возраста. И с каждым днем все больше погружались в это детское
+                                (беззаботное), но все же взрослое - это большие дети. И что именно детской
+                                непосредственности и открытости нам часто не хватает для счастья и гармоничной
+                                жизни.<br>
+                                Я получила мощный толчок вперед, уверена, что накопленный нам потенциал пойдёт на благие
+                                дела 🌟<br>
+                                До следующего года @asanafest, обязательно привезу с собой друзей ❤️❤️
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <img class="reviews-bottom-smoke" alt="облака" src="./images/Smoke-bottom--reviews.png">
+            </section>
+
+
+            <section class="tickets-block" id="tickets-block">
+                <h3 class="title-block-site tickets-title">Стоимость</h3>
+                <div class="container-grid-tickets">
+                    <div class="select-wrapper">
+                        <select class="tickets-select" id="festival">
+                            <option value="all">1-й заезд, 11-17 июня</option>
+                            <option value="asanafest">2-й заезд, 18-24 июня</option>
+                            <option value="turkey">3-й заезд, 24-30 августа</option>
+                            <option value="crimea">4-й заезд, 31 августа - 6 сентября</option>
+                        </select>
+                    </div>
+                    <div class="tickets-banner tickets-banner1">
+                        <div class="ticket-banner" data-price="0">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title"> Детский <br> до 5 лет</h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Baby
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text">Бесплатно</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                        <div class="ticket-banner" data-price="1200">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title"> Детский <br> от 5 до 14 лет</h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Study
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Программа Pro
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Сертификат
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text-order">одна неделя</p>
+                                <p class="ticket-banner-text">1 200₽</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                        <div class="ticket-banner" data-price="2500">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title">Взрослый <br> Unity </h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Study
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Сертификат
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text-order">одна неделя</p>
+                                <p class="ticket-banner-text">2 500₽</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tickets-banner tickets-banner2">
+                        <div class="ticket-banner" data-price="3500">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title">Взрослый <br> PRO</h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Study
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Программа Pro
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Сертификат
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text">3 500₽</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                        <div class="ticket-banner" data-price="3800">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title">Категория <br> 50+ Unity</h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Study
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Программа Pro
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Сертификат
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text-order">одна неделя</p>
+                                <p class="ticket-banner-text">3 800₽</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                        <div class="ticket-banner" data-price="4200">
+                            <img class="ticket-banner-img" src="./images/Group 18 (1).svg">
+                            <h4 class="ticket-banner-title">Категория <br> 50+ Pro</h4>
+                            <ul class="ticket-banner-list">
+                                <li class="ticket-banner-list-item">
+                                    Программа Study
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Развлекательная программа
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Видеозаписи занятий
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Программа Pro
+                                </li>
+                                <li class="ticket-banner-list-item">
+                                    Сертификат
+                                </li>
+                            </ul>
+                            <div class="ticket-banner-text-container">
+                                <p class="ticket-banner-text-order">одна неделя</p>
+                                <p class="ticket-banner-text">4 200₽</p>
+                            </div>
+                            <div class="ticket-banner-quantity">
+                                <button class="ticket-banner-quantity-button ticket-minus">-</button>
+                                <span class="ticket-quantity">0</span>
+                                <button class="ticket-banner-quantity-button ticket-plus">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container-price-period">
+                        <button class="price-period-button price-period-button-prev">‹</button>
+                        <div class="price-period">
+                            <p class="price-period-title">сейчас ценовой период №4</p>
+                            <div class="price-period-carousel">
+                                <button class="price-period-carousel-button price-period-carousel-button-left old">8
+                                    000₽</button>
+                                <button class="price-period-carousel-button active">9 000₽</button>
+                                <button class="price-period-carousel-button price-period-carousel-button-right">10
+                                    000₽</button>
+                            </div>
+                            <p class="price-period-text">Стоимость увеличится через N проданных билетов</p>
+                        </div>
+                        <button class="price-period-button price-period-button-next">›</button>
+                    </div>
+                    <div class="choice">
+                        <div class="choice-title-container">
+                            <h3 class="choice-title">Вы выбрали:</h3>
+                        </div>
+                        <div class="choice-container" id="selected-list">
+                        </div>
+                        <div class="total">
+                            <p class="total-text">Итого:</p>
+                            <p class="total-price" id="total-price">0 ₽</p>
+                        </div>
+                        <div class="choice-button-container">
+                            <a class="choice-link-button" href="#">
+                                <button class="choice-button">
+                                    Оформить заказ
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <p class="additional-services-title">Проживание, питание и дополнительные услуги</p>
+                <div class="accordion-container">
+                    <!-- ПРОЖИВАНИЕ – открыто по умолчанию -->
+                    <div class="accordion-item" id="item1">
+                        <div class="accordion-header open" onclick="toggleSection('item1')">
+                            <h3>ПРОЖИВАНИЕ</h3>
+                            <span class="toggle-arrow"></span>
+                        </div>
+                        <div class="accordion-content open">
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1 место</span>
+                                        <span>ГОСТИНИЦА</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">3 800 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1 место</span>
+                                        <span>КОРПУС</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">2 100 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>1</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1 место</span>
+                                        <span>ДОМИК</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">1 800 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                    <div class="stock">осталось 10 шт</div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1 место</span>
+                                        <span>ДОПОЛНИТЕЛЬНОЕ МЕСТО</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">200 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1 место</span>
+                                        <span>ПОД ПАЛАТКУ</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">400 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ПИТАНИЕ – закрыто -->
+                    <div class="accordion-item" id="item2">
+                        <div class="accordion-header" onclick="toggleSection('item2')">
+                            <h3>ПИТАНИЕ</h3>
+                            <span class="toggle-arrow"></span>
+                        </div>
+                        <div class="accordion-content">
+                            <p style="text-align:center; color:#999;">Варианты питания будут добавлены позже</p>
+                        </div>
+                    </div>
+
+                    <!-- ТРАНСФЕР – закрыто -->
+                    <div class="accordion-item" id="item3">
+                        <div class="accordion-header" onclick="toggleSection('item3')">
+                            <h3>ТРАНСФЕР</h3>
+                            <span class="toggle-arrow"></span>
+                        </div>
+                        <div class="accordion-content">
+                            <p style="text-align:center; color:#999;">Варианты трансфера будут добавлены позже</p>
+                        </div>
+                    </div>
+
+                    <!-- АРЕНДА СНАРЯЖЕНИЯ – закрыто -->
+                    <div class="accordion-item" id="item4">
+                        <div class="accordion-header" onclick="toggleSection('item4')">
+                            <h3>АРЕНДА СНАРЯЖЕНИЯ</h3>
+                            <span class="toggle-arrow"></span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1-местная</span>
+                                        <span>ПАЛАТКА</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">1 000 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>2-местная</span>
+                                        <span>ПАЛАТКА</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">1 500 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>4-местная</span>
+                                        <span>ПАЛАТКА</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">2 000 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                    <div class="stock">осталось 10 шт</div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>1-местный</span>
+                                        <span>КАРЕМАТ</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">500 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>ЛЕТНИЙ</span>
+                                        <span>СПАЛЬНИК</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">500 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="option-row">
+                                <div class="option-name">
+                                    <div class="option-name-text">
+                                        <span>ЗИМНИЙ</span>
+                                        <span>СПАЛЬНИК</span>
+                                    </div>
+                                    <span class="question">?</span>
+                                </div>
+                                <div class="price-block">
+                                    <div class="price-label">СТОИМОСТЬ</div>
+                                    <div class="price-value">700 ₽</div>
+                                </div>
+                                <div class="quantity-block">
+                                    <div class="quantity">
+                                        <button onclick="changeQty(this, -1)">−</button>
+                                        <span>0</span>
+                                        <button onclick="changeQty(this, 1)">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <img class="smoke-bg" src="./images/Smoke 4.png">
+            </section>
+
+            <section class="hint">
+                <h2 class="title-block-site hint-heading">
+                    Как забронировать номер
+                </h2>
+                <div class="hint-cards">
+                    <div class="hint-card arrow-one">
+                        <img class="img-hint-card" src="./images/Group 60.svg">
+                        <p class="text-hint-card">Ознакомьтесь с вариантами размещения</p>
+                        <svg class="arrowSvg1" width="78" height="66" viewBox="0 0 78 66" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M69.9734 65.4692C70.1862 65.8245 70.6468 65.94 71.0022 65.7272L76.7928 62.2585C77.1481 62.0457 77.2636 61.5851 77.0508 61.2297C76.8379 60.8744 76.3773 60.7589 76.022 60.9717L70.8748 64.055L67.7915 58.9078C67.5787 58.5524 67.1181 58.4369 66.7627 58.6498C66.4074 58.8626 66.2919 59.3233 66.5047 59.6786L69.9734 65.4692ZM0.369825 6.46739L0.739944 7.1197C10.0908 1.8141 33.6568 -4.45416 53.1174 12.8125L53.6151 12.2515L54.1129 11.6904C33.9818 -6.17105 9.64922 0.339998 -0.000293959 5.81507L0.369825 6.46739ZM53.6151 12.2515L53.1174 12.8125C72.6333 30.1282 72.4289 54.7743 69.8893 64.9014L70.6168 65.0838L71.3443 65.2662C73.9668 54.8084 74.1886 29.5028 54.1129 11.6904L53.6151 12.2515Z"
+                                fill="#17BEBB" />
+                        </svg>
+                    </div>
+                    <div class="hint-card arrow-two">
+                        <img class="img-hint-card" src="./images/Group 60 (1).svg">
+                        <p class="text-hint-card">Позвоните в гостиницу и задайте все возникшие вопросы</p>
+                        <svg class="arrowSvg2" width="31" height="90" viewBox="0 0 31 90" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15.1613 44.4437L15.1929 45.193L15.1613 44.4437ZM16.4981 39.2326L16.3117 39.9591L16.4981 39.2326ZM11.9556 89.2965C12.3673 89.3427 12.7384 89.0465 12.7847 88.6349L13.538 81.927C13.5843 81.5154 13.288 81.1443 12.8764 81.098C12.4648 81.0518 12.0936 81.348 12.0474 81.7596L11.3777 87.7221L5.41523 87.0525C5.0036 87.0063 4.63243 87.3025 4.5862 87.7141C4.53997 88.1257 4.83619 88.4969 5.24781 88.5431L11.9556 89.2965ZM30.8897 0.988914L31.0057 0.247927C24.2916 -0.802466 18.3257 1.57694 13.5842 5.65344C8.85236 9.72168 5.30947 15.5004 3.37735 21.3585C1.45018 27.2016 1.08998 33.2375 2.87559 37.7995C3.77365 40.0939 5.22004 42.0252 7.28693 43.3428C9.35298 44.6598 11.9838 45.3286 15.1929 45.193L15.1613 44.4437L15.1296 43.6944C12.1664 43.8195 9.85301 43.1997 8.09324 42.0779C6.3343 40.9566 5.07324 39.2988 4.2724 37.2528C2.66024 33.1339 2.93655 27.4839 4.80187 21.8283C6.66224 16.1877 10.0678 10.6548 14.5621 6.79085C19.0468 2.93511 24.5847 0.761634 30.7738 1.7299L30.8897 0.988914ZM15.1613 44.4437L15.1929 45.193C16.5531 45.1356 17.6062 44.8002 18.3436 44.2332C19.097 43.6538 19.4707 42.868 19.5028 42.052C19.5647 40.4765 18.3664 38.9376 16.6845 38.5061L16.4981 39.2326L16.3117 39.9591C17.3778 40.2326 18.0354 41.1926 18.0039 41.9931C17.9893 42.3651 17.8291 42.7365 17.4292 43.0441C17.0132 43.364 16.2936 43.6452 15.1296 43.6944L15.1613 44.4437ZM16.4981 39.2326L16.6845 38.5061C14.2778 37.8887 11.231 39.0127 8.48875 41.2663C5.71023 43.5497 3.0993 47.0994 1.52591 51.6556C-1.63389 60.8059 -0.589071 73.9296 11.4531 89.019L12.0393 88.5512L12.6256 88.0833C0.83971 73.3152 -0.0172552 60.7198 2.94375 52.1453C4.43077 47.8391 6.88589 44.525 9.44111 42.4251C12.0326 40.2955 14.5873 39.5167 16.3117 39.9591L16.4981 39.2326Z"
+                                fill="#17BEBB" />
+                        </svg>
+                    </div>
+                    <div class="hint-card arrow-three">
+                        <img class="img-hint-card" src="./images/Group 60 (2).svg">
+                        <p class="text-hint-card">Оплатите выбранные вами билеты</p>
+                        <svg class="arrowSvg3" width="65" height="64" viewBox="0 0 65 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M53.0479 22.8761L53.5422 22.312L53.0479 22.8761ZM53.8318 62.9665C53.9543 63.3622 54.3744 63.5836 54.7701 63.461L61.2179 61.4641C61.6136 61.3415 61.835 60.9214 61.7125 60.5258C61.5899 60.1301 61.1698 59.9087 60.7742 60.0312L55.0427 61.8063L53.2677 56.0749C53.1451 55.6792 52.725 55.4578 52.3294 55.5804C51.9337 55.7029 51.7123 56.123 51.8348 56.5187L53.8318 62.9665ZM0.54924 13.7434L1.09928 14.2532C10.413 4.20572 22.9978 0.940993 34.2427 1.57591C39.8643 1.89332 45.1298 3.18532 49.4527 5.07584C53.7885 6.97195 57.1166 9.44329 58.9369 12.077L59.5538 11.6505L60.1708 11.2241C58.1357 8.27969 54.5355 5.6615 50.0538 3.70151C45.5592 1.73594 40.1179 0.405251 34.3272 0.0782944C22.7474 -0.575533 9.68531 2.78423 -0.000795979 13.2335L0.54924 13.7434ZM59.5538 11.6505L58.9369 12.077C62.7005 17.5222 63.1246 21.8471 62.2472 24.8455C61.3589 27.8815 59.126 29.6418 57.3926 30.0118L57.5491 30.7452L57.7057 31.4787C60.0363 30.9813 62.6611 28.7723 63.6869 25.2668C64.7235 21.7238 64.118 16.9349 60.1708 11.2241L59.5538 11.6505ZM57.5491 30.7452L57.3926 30.0118C55.5213 30.4111 53.3112 30.1838 51.3914 29.3806C49.471 28.5771 47.9244 27.2355 47.2486 25.4781L46.5486 25.7472L45.8486 26.0164C46.7117 28.2614 48.6333 29.8526 50.8124 30.7643C52.9921 31.6763 55.5129 31.9467 57.7057 31.4787L57.5491 30.7452ZM46.5486 25.7472L47.2486 25.4781C46.9201 24.6237 46.9732 23.9939 47.1752 23.5523C47.3801 23.1042 47.7868 22.7441 48.362 22.5263C49.5337 22.0827 51.2531 22.3003 52.5535 23.4401L53.0479 22.8761L53.5422 22.312C51.8434 20.8231 49.5437 20.475 47.8308 21.1235C46.9638 21.4518 46.2118 22.0522 45.8111 22.9285C45.4073 23.8113 45.4076 24.8696 45.8486 26.0164L46.5486 25.7472ZM53.0479 22.8761L52.5535 23.4401C57.9358 28.1575 59.5509 35.4699 59.1496 42.9101C58.7489 50.3395 56.3413 57.7341 53.8847 62.3949L54.5482 62.7446L55.2117 63.0943C57.7608 58.2578 60.2341 50.6536 60.6474 42.9909C61.0602 35.339 59.4223 27.4658 53.5422 22.312L53.0479 22.8761Z"
+                                fill="#17BEBB" />
+                        </svg>
+                    </div>
+                    <div class="hint-card">
+                        <img class="img-hint-card" src="./images/Group 60 (3).svg">
+                        <p class="text-hint-card">Отправьте заявку на размещение и питание. Гостиница выставит счёт.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quote">
+                <div class="container-quote">
+                    <img class="quotation-marks" src="./images/right-quote-sign.svg">
+                    <div class="quote-text-block">
+                        <p class="text-quote">Если хочешь перемен в будущем –стань этой переменой в настоящем</p>
+                        <p class="bold-text-quote">Махатма ганди</p>
+                    </div>
+                    <img class="author-photo" src="./images/image 20.png">
+                </div>
+            </section>
+
+            <section class="questions-answers">
+                <h3 class="title-block-site article-heading questions-answers-heading">Вопросы-ответы</h3>
+                <div class="faq-contain">
+                    <div class="faq">
+
+                        <!-- Вопрос 1 -->
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Есть ли на месте мобильная связь и интернет? Можно ли зарядить телефон?
+                                </div>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                Опыт практики с 2005 года, опыт преподавания с 2007 года. Высшее медицинское
+                                образование,
+                                компетенция в сфере психологии и психотерапии. Начал свой путь йоги с многолетней
+                                практики
+                                по методике YOGA23 Андрея Сидерского, затем, знакомясь с различными школами, стилями и
+                                направлениями, на основе личного опыта.<br><br>
+                                Опыт практики с 2005 года, опыт преподавания с 2007 года. Высшее медицинское
+                                образование,
+                                компетенция в сфере психологии и психотерапии. Начал свой путь йоги с многолетней
+                                практики
+                                по методике YOGA23 Андрея Сидерского, затем, знакомясь с различными школами, стилями и
+                                направлениями, на основе личного опыта. <a href="#">подробнее →</a>
+                            </div>
+                        </div>
+
+                        <!-- Вопрос 2 -->
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Есть ли место для хранения ценных вещей?
+                                </div>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                Да, на территории есть сейфовые ячейки или охраняемое место для хранения ценностей.
+                                Подробности уточняйте у организаторов при бронировании.
+                            </div>
+                        </div>
+
+                        <!-- Вопрос 3 -->
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Если оплатить и потом не поехать, деньги возвращают?
+                                </div>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+
+
+                                Политика возврата зависит от условий бронирования. Обычно при отмене за определённый
+                                срок до
+                                начала — полный или частичный возврат. Подробные условия указаны в договоре или на
+                                странице
+                                бронирования.
+                            </div>
+                        </div>
+
+                        <!-- Вопрос 4 -->
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Что входит в сумму оргвзноса?
+                                </div>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                В оргвзнос обычно входит проживание, питание (по выбранному типу), участие в занятиях,
+                                использование инфраструктуры (бассейн, зал и т.д.). Дополнительные услуги (трансфер,
+                                экскурсии) оплачиваются отдельно.
+                            </div>
+                        </div>
+
+                        <!-- Вопрос 5 -->
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <div class="faq-question">
+                                    Можно ли привезти с собой животное?
+                                </div>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                К сожалению, размещение с животными не предусмотрено. Это связано с санитарными нормами
+                                и
+                                комфортом других участников.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <script>
+                    // Аккордеон для всех вопросов
+                    document.querySelectorAll('.faq-header').forEach(header => {
+                        header.addEventListener('click', () => {
+                            const item = header.parentElement;
+                            item.classList.toggle('open');
+                        });
+                    });
+                </script>
+            </section>
+
+            <section class="our-team">
+                <h3 class="title-block-site article-heading our-team-heading">Наша Команда</h3>
+
+                <!--Слайдер Slick-->
+                <div class=wrapper>
+                    <div class="slider slider-our-team">
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (14).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (15).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации</p>
+                                        <h4 class="title-article-card">Анастасия Королёва</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (16).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Инструктор <br> по Йоге</p>
+                                        <h4 class="title-article-card">Сергей Горбачёв</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (14).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (17).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+
+
+                        <!--Дублирование карточек-->
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (14).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (15).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации</p>
+                                        <h4 class="title-article-card">Анастасия Королёва</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (16).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Инструктор <br> по Йоге</p>
+                                        <h4 class="title-article-card">Сергей Горбачёв</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (14).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (17).png">
+                                    <div class="container-card-text-articl">
+                                        <p class="profession">Преподаватель <br> по медитации и йоге</p>
+                                        <h4 class="title-article-card">Сергей Чернов</h4>
+                                        <p class="text-article-card">Опыт практики с 2005 года, опыт преподавания с 2007
+                                            года. Высшее медицинское образова-ние, компетенция в сфере психологии и
+                                            психотерапии.</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                    </div>
+
+                    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+                        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+                        crossorigin="anonymous"></script>
+                    <script src="./js/slick.min.js"></script>
+                    <script src="./js/script.js"></script>
+                </div>
+            </section>
+
+            <section class="subscription">
+                <div class="form-subscription">
+                    <div class="contacts-form">
+                        <div class="inform-text">
+                            <h4 class="title-form">Подписка</h4>
+                            <p class="text-form">
+                                Получай фестивальные новости на электронную почту или в мессенджеры. Периодически
+                                проводятся
+                                скидочные акции и конкурсы для подписчиков, а еще еженедельно мы рассылаем наиболее
+                                актуальные и интересные новости.
+                            </p>
+                        </div>
+                        <div class="email-form">
+                            <input class="input-email" type="email" placeholder="Введите свой email">
+                            <button class="button button-form">
+                                Подписаться
+                            </button>
+                        </div>
+                    </div>
+                    <div class="massenger-form">
+                        <a class="subscription-form-link" target="_blank" href="">
+                            <button class="button subscription-form-button vk-button">
+                                <img class="form-img" src="./images/vk-v2 1.svg" alt="ВК">
+                                <p class="form-text-button">VK рассылка</p>
+                            </button>
+                        </a>
+                        <a class="subscription-form-link" target="_blank" href="">
+                            <button class="button subscription-form-button">
+                                <img class="form-img" src="./images/Group 170.svg" alt="Телеграмм">
+                                <p class="form-text-button">TELEGRAM канал</p>
+                            </button>
+                        </a>
+                        <a class="subscription-form-link" target="_blank" href="">
+                            <button class="button subscription-form-button">
+                                <img class="form-img" src="./images/Ватсап.svg" alt="Вотсапп">
+                                <p class="form-text-button">WHATSAP канал</p>
+                            </button>
+                        </a>
+                        <a class="subscription-form-link" target="_blank" href="">
+                            <button class="button subscription-form-button">
+                                <div class="bg-icon youtube-icon">
+                                    <img class="form-img" src="./images/Youtube (2).svg" alt="Ютуб">
+                                </div>
+
+                                <p class="form-text-button">YOUTUBE канал</p>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="articles" id="articles">
+                <h3 class="title-block-site article-heading">Статьи</h3>
+                <!--Слайдер Slick-->
+                <div class=wrapper>
+                    <div class="slider slider-articles">
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (6).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (6).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (3).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">О дыхальных практиках в йоге – что такое
+                                            пранаяма?
+                                        </h4>
+                                        <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли
+                                            помните. Мы напомним вам. Это был вдох....</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (4).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (4).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+
+
+                        <!--Дублирование карточек-->
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (6).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/Mask group (6).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                        <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с
+                                            йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (3).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">О дыхальных практиках в йоге – что такое
+                                            пранаяма?
+                                        </h4>
+                                        <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли
+                                            помните. Мы напомним вам. Это был вдох....</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (4).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                        <div class="slider_item">
+                            <a class="link-article-card" href="">
+                                <article class="article-card">
+                                    <img class="image-card" src="./images/фото (4).png">
+                                    <div class="container-card-text-articl">
+                                        <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                        <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была
+                                            создана для оздоровления и гармонизации в физическом...</p>
+                                    </div>
+                                </article>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container-button-articles">
+                    <a class="button-articles-link" href="article.html" target="_blank">
+                        <button class="button button-articles">Все статьи</button>
+                    </a>
+                </div>
+            </section>
+
+            <section class="banner-quote">
+                <h2 class="heading-banner-quote"><span class="bg-quote">Помни</span>, лучшая <span class="no-wrap">асана
+                        -
+                        улыбасана</span> и обнимасана!</h2>
+                <a class="link-banner-quote" href="#tickets-block">
+                    <button class="button button-banner-quote">
+                        Купить билет
+                    </button>
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="contacts">
+                <div class="footer-logo">
+                    <img class="footerlogo-image" alt="Логотип компании" src="./images/Logo (1).svg">
+                </div>
+                <div class="footer_menu">
+                    <div class="footer-menu-1">
+                        <ul class="footer-menu-list">
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Программа
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Место
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Отзывы
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Статьи
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Видео
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-menu-2">
+                        <ul class="footer-menu-list">
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Фотографии
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Волонтерам
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Торговым точкам
+                                </a>
+                            </li>
+                            <li class="footer-menu-list-items">
+                                <a class="footer-menu-list-items-link" href="">
+                                    Билеты
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer_social">
+                    <div class="social">
+                        <ul class="footer-list-social">
+                            <li class="footer-menu-list-social">
+                                <a class="footer-menu-list-social-link" href="">
+                                    <img class="footer-icon-social" alt="Телеграмм" src="./images/Group 170.svg">
+                                </a>
+                                <p class="footer-text-social">/asanafest</p>
+                            </li>
+                            <li class="footer-menu-list-social">
+                                <a class="footer-menu-list-social-link" href="">
+                                    <img class="footer-icon-social" alt="ВК" src="./images/ВК.svg">
+                                </a>
+                                <p class="footer-text-social">/asanafest</p>
+                            </li>
+                            <li class="footer-menu-list-social">
+                                <a class="footer-menu-list-social-link" href="">
+                                    <img class="footer-icon-social" alt="Инстаграмм" src="./images/Group 92.svg">
+                                </a>
+                                <p class="footer-text-social">/asanafest</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-contacts-social">
+                        <div class="contacts-footer">
+                            <a class="contacts-mobile-link" href="tel:+7(918) 4-333-108">+7(918) 4-333-108</a>
+                            <a class="contacts-email-link" href="mail:pochta@asanafest.ru">pochta@asanafest.ru</a>
+                            <p class="contacts-text-footer">Напишите нам в мессенджер:</p>
+                        </div>
+                        <div class="footer-icon-social-contacts">
+                            <ul class="footer-icon-social-contacts-list">
+                                <li class="footer-icon-social-contacts-list-item">
+                                    <a class="footer-menu-list-social-link" href="">
+                                        <img class="footer-icon-social-contacts-image" alt="Телеграмм"
+                                            src="./images/Group 170.svg">
+                                    </a>
+                                </li>
+                                <li class="footer-icon-social-contacts-list-item">
+                                    <a class="footer-menu-list-social-link" href="">
+                                        <img class="footer-icon-social-contacts-image" alt="Вотсапп"
+                                            src="./images/wh.svg">
+                                    </a>
+                                </li>
+                                <li class="footer-icon-social-contacts-list-item">
+                                    <a class="footer-menu-list-social-link" href="">
+                                        <img class="footer-icon-social-contacts-image" alt="ВК"
+                                            src="./images/vk-v2 1.svg">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="block-border"></div>
+            <div class="dop-info">
+                <p class="text-dop-info">© 2017-2023 Asana Festival</p>
+                <a class="link-dop-info" href="">Политика обработки персональных данных</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const ticketsSwiper = new Swiper('.ticketsSwiper', {
+            slidesPerView: 1.2,
+            spaceBetween: 16,
+            spaceBetween: 20,
+            centeredSlides: true,
+            initialSlide: 0,
+            pagination: {
+                el: '.ticketsSwiper .swiper-pagination',
+                clickable: true,
+                renderBullet: function (index, className) {
+                    return '<span class="' + className + '"></span>';
+                }
+            },
+            breakpoints: {
+                480: {
+                    slidesPerView: 1,
+                },
+                1024: {
+                    slidesPerView: 3,
+                }
+            }
+        });
+        window.addEventListener('resize', () => {
+            ticketsSwiper.update();
+        });
+    </script>
+
+</body>
+
+</html>

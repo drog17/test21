@@ -1,0 +1,542 @@
+.header{
+    min-height: 237px;
+    background-image: none;
+    background: linear-gradient(225.00deg, rgba(255, 205.02, 76.5, 1), rgba(196.05, 0, 227.38, 1) 100%); 
+
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: url(../images/Rectangle\ 4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+    width: 1922px;
+    height: 265px;
+}
+
+/*Расставление z-index шапки*/
+.container-logo,
+.navigation,
+.header-info,
+.info-llner,
+.text-llner,
+.name-llner,
+.llner,
+.header-heading,
+.container-block,
+.data-info,
+.point,
+.place-info,
+.basket-button{
+    z-index: 4;
+}
+
+.header::after{
+    position: absolute;
+    top: 38%;
+    content:'';
+    background-image: url(../images/Smoke\ 2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-height: 150px;
+    z-index: 2;
+}
+
+
+.main{
+    display: flex;
+    flex-direction: column;
+    gap:21px;
+    
+}
+
+.section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 69px 375px 0;
+    position: relative;
+    z-index: 4;
+}
+
+.trainer{
+    padding-bottom: 211px;
+}
+    
+.section:nth-child(2){
+    padding-top: 71px;
+    padding-bottom: 17px;
+}
+
+.hero-heading{
+    background-image: url(../images/BG-programma.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 599px;
+    height: 90px;
+    padding-top: 24px;
+    font-family: 'Asana_font', sans-serif;
+    font-size: 56px;
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgba(253, 253, 253, 1);
+    z-index: 1;
+    margin-bottom: 63px;
+}
+
+.vector-image{
+    width: 261px;
+    height: 73px;  
+}
+
+.card-block{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.baza-info-text{
+    font-family: 'Montserrat', sans-serif;
+    color: rgba(155, 6, 254, 1);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: 5px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.mini-text{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-left: 201px;
+}
+
+.mini-info-text{
+    color: rgba(44, 7, 53, 1);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 1px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.grey{
+    color: rgba(44, 7, 53, 0.3);
+}
+
+.img-card-block{
+    object-fit: cover;
+}
+
+.container-block-text{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 25px;
+}
+.text-block-card{
+    max-width: 770px;
+    text-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.text-card{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%;
+    text-align: left;
+    color: rgba(44, 7, 53, 1);
+}
+
+
+.button-card{
+    color: rgba(253, 253, 253, 1);
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: rgba(23, 190, 187, 1);
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+    padding: 34px 69px;
+}
+
+.link-block-card{
+    display: flex;
+    flex-direction: column;
+    gap: 31px;
+    text-align: left;
+    margin-top: -15px;
+}
+
+.link-more{
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.link-card-read{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 160%;
+    text-align: left;
+    color: rgba(155, 6, 254, 1);
+    text-decoration: none;
+}
+
+.button-link-card{
+    min-width: 93px;
+    height: 32px;
+    padding: 5px 15px;
+    border: none;
+    outline: none;
+    color: rgba(155, 6, 254, 1);
+    font-family: Montserrat;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 1px;
+    text-align: left;
+    cursor: pointer;
+    background: rgba(155, 6, 254, 0.1);
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.button-link-card::before{
+    content: '•';
+    color: rgba(155, 6, 254, 1);  
+    margin-right: 8px;
+}
+
+.link-card,
+.link-card-mobile{
+    text-decoration: none;
+}
+
+.button-link-card-mobile{
+    display: none;
+}
+
+.order-color{
+    background-color: rgba(251, 174, 10, 0.1);
+    color: rgba(251, 174, 10, 1);
+}
+
+.order-color-2{
+    color: rgba(127, 164, 33, 1);
+    background-color: rgba(127, 164, 33, 0.1);
+}
+
+.banner-quote {
+    display: flex;
+    position: relative;
+    background-image: url(../images/Pic.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-height: 595px;
+    padding: 255px 373px 100px 372px;
+}
+
+.bg-quote{
+    background-image: url(../images/bg-quote.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 323px;
+    height: 88px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer{
+    padding: 55px 375px 30px;
+}
+
+
+/*Раздел Блог*/
+.vector-artkl{
+    inset: 53px 39%;
+}
+
+.blog{
+    padding-bottom: 36px;
+}
+
+.section .block-border{
+    display: block;
+    height: 1px;
+    width: 1171px;
+    border: 1px solid rgb(44, 7, 53, 0.1);
+    margin-top: 56px;
+    margin-bottom: 64px;
+}
+
+
+
+/*Стилизация при наведении мыши и Tab*/
+.link-card-read:hover, 
+.button-link-card:hover, 
+.footer-menu-list-items-link:hover,
+.mobile-menu-list li:hover,
+.mobile-menu-bottom-list li:hover,
+.button-link-card-mobile:hover{
+    border-bottom: 3px solid rgb(44, 7, 53, 0.2);
+    max-width: 220px;
+}
+
+.menu-button:hover,
+.basket-button:hover,
+.link-more:hover,  
+.link-banner-quote:hover, 
+.footer-icon-social:hover, 
+.footer-icon-social-contacts-image:hover, 
+.frame29-image:hover,
+.tooltip-button:hover{
+    transform:scale(1.1);
+}
+
+
+@media (max-width:1680px){
+    .header-container{
+        padding: 56px 145px 19px;
+    }
+    .mini-text{
+        margin-left: 0;
+    }
+}
+
+@media (max-width:1556px){
+    .banner-quote{
+        padding: 255px 373px 100px 233px;
+    }
+    .footer{
+        padding: 55px 263px 30px;
+    }
+}
+
+@media (max-width:1408px){
+    .banner-quote{
+        padding: 255px 373px 100px 131px;
+    }
+}
+
+@media (max-width:1316px){
+    .section{
+        padding: 69px 176px 0;
+    }
+    .banner-quote{
+        padding: 255px 373px 100px 112px;
+    }
+    .heading-banner-quote::after{
+        inset: -19% 96%;;
+    }
+    .button-banner-quote{
+        margin-left: 91px;
+    }
+    .footer{
+        padding: 55px 152px 30px;
+    }
+}
+
+@media (max-width:1212px){
+    .header-container{
+        padding: 56px 48px 19px;
+    }
+    .hero-heading{
+        font-size: 50px;
+    }
+}
+
+@media (max-width:950px){
+    .hero-heading{
+        font-size: 44px;
+    }
+    .footer{
+        padding: 55px 42px 30px;
+    }
+    .section{
+        padding: 69px 108px 0;
+    }
+}
+
+@media (max-width:762px){
+    .banner-quote{
+        padding: 182px 138px 100px 112px;
+    }
+    .footer{
+        padding: 55px 207px 30px;
+    }
+    .button-banner-quote{
+        margin-left: 0;
+    }
+}
+
+@media (max-width:681px){
+    .footer{
+        padding: 55px 156px 30px;
+    }
+}
+
+@media (max-width:573px){
+    .section{
+        padding: 69px 67px 0;
+    }
+    .button-card{
+        padding: 20px 69px;
+    }
+    .hero-heading{
+        background-image: url(../images/BG\ \(1\).png);
+        width: 365px;
+        height: 68.3px;
+        font-size: 30px;
+    }
+    .footer{
+        padding: 55px 108px 30px;
+    }
+}
+
+@media (max-width:458px){
+    .footer{
+        padding: 55px 49px 30px;
+    }
+}
+
+@media (max-width:376px){
+    .header{
+        min-height: 143px;
+    }
+    .header::after {
+        top: 30px;
+    }
+    .overlay {
+        height: 146px;
+    }
+    .header-container{
+        padding: 25px 0px 5px;
+    }
+    .logo-image {
+        width: 227px;
+    }
+    .section{
+        padding: 20px 15px 0;
+    }
+    .hero-heading{
+        font-size: 23px;
+        width: 242px;
+        height: 46.3px;
+        padding-top: 17px;
+        margin-bottom: 38px;
+    }
+    .img-card-block{
+        min-height: 215px;
+        height: 215px;
+        border-radius: 8px;
+    }
+    .mini-text {
+        gap: 6px;
+    }
+    .baza-info-text{
+        font-size: 10px;
+    }
+    .mini-info-text{
+        font-size: 20px;
+    }
+    .text-block-card .text-card:not(:first-child){
+        display: none;
+    }
+    .text-card{
+        font-size: 16px;
+    }
+    .link-card{
+        display: none;
+    }
+
+    .link-card-mobile,
+    .button-link-card-mobile{
+    display: block;
+    }
+    .link-card-read{
+        font-size: 16px;
+    }
+    .section .block-border{
+        margin-top: 25px;
+        margin-bottom: 31px;
+    }
+    .button-card{
+        padding: 15px 100px;
+        font-size: 14px;
+    }
+    .section:nth-child(2){
+        padding-top: 126px;
+    }
+    .banner-quote {
+        padding: 140px 16px 68px;
+        gap: 55px;
+    }
+    .heading-banner-quote{
+        font-size: 32px;
+    }
+    .footer{
+        padding: 0px 49px 30px;
+}
+}
+
+/* ================================
+   📱 АДАПТИВ БЛОКОВ ПРОГРАММ
+================================ */
+
+@media (max-width: 768px) {
+
+  .programm-block {
+    padding: 40px 20px;
+  }
+
+  .programm-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .programm-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .programm-info h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 375px) {
+
+  .programm-block {
+    padding: 30px 15px;
+  }
+
+  .programm-info h3 {
+    font-size: 18px;
+  }
+
+  .programm-info p {
+    font-size: 14px;
+  }
+
+  .programm-card {
+    gap: 15px;
+  }
+}

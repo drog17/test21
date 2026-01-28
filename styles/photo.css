@@ -1,0 +1,660 @@
+.header{
+    min-height: 260px;
+    background: linear-gradient(225.00deg, rgba(255, 205.02, 76.5, 1), rgba(196.05, 0, 227.38, 1) 100%); 
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: url(../images/Rectangle\ 4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+    width: 1922px;
+    height: 265px;
+}
+
+/*Расставление z-index шапки*/
+.container-logo,
+.navigation,
+.header-info,
+.info-llner,
+.text-llner,
+.name-llner,
+.llner,
+.header-heading,
+.container-block,
+.data-info,
+.point,
+.place-info,
+.basket-button{
+    z-index: 4;
+}
+
+.header::after{
+    position: absolute;
+    top: 38%;
+    content:'';
+    background-image: url(../images/Smoke\ 4\ \(3\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-height: 150px;
+    z-index: 2;
+}
+
+.gallery-photo{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-photo2023{
+    position: relative;
+    background-color: rgba(243, 237, 248, 1);
+    padding: 45px 80px 223px;
+}
+
+.gallery-photo2023::after{
+    position: absolute;
+    inset: 95% 0 0 0;
+    content:'';
+    background-image: url(../images/Smoke\ 4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-height: 150px;
+    z-index: 2;
+}
+
+.gallery-photo-title{
+    background-image: url(../images/BG-gallery-list.svg);
+    background-repeat: no-repeat;
+    width: 599px;
+    height: 90px;
+    padding-top: 22px;
+    margin-bottom: 77px;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 100%;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.gallery-photo2022{
+    padding: 67px 80px 114px;
+}
+
+.container-gallery-continuation{
+    max-width: 1760px;
+    height: 740px;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fit, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    margin-top: 8px;
+}
+
+.image-item11{
+    grid-column: 4/5;
+    grid-row: 1/4;
+}
+
+.image-item12{
+    grid-column: 4/5;
+    grid-row: 4/7;
+}
+
+.image-item13{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+.image-item14{
+    grid-column: 1/2;
+    grid-row: 2/7;
+}
+
+.image-item15{
+    grid-column: 2/3;
+    grid-row: 4/7;
+}
+
+.image-item16{
+    grid-column: 2/3;
+    grid-row: 1/4;
+}
+
+.image-item17{
+    grid-column: 5/6;
+    grid-row: 1/5;
+}
+
+.image-item18{
+    grid-column: 5/6;
+    grid-row: 5/7;
+}
+
+.image-item19{
+    grid-column: 3/4;
+    grid-row: 1/3;
+}
+
+.image-item20{
+    grid-column: 3/4;
+    grid-row: 3/7;
+}
+
+.link-card-read:hover, 
+.button-link-card:hover, 
+.footer-menu-list-items-link:hover,
+.mobile-menu-list li:hover,
+.mobile-menu-bottom-list li:hover{
+    border-bottom: 3px solid rgb(44, 7, 53, 0.2);
+    max-width: 220px;
+}
+
+.menu-button:hover,
+.basket-button:hover,
+.link-more:hover,  
+.link-banner-quote:hover, 
+.footer-icon-social:hover, 
+.footer-icon-social-contacts-image:hover, 
+.frame29-image:hover,
+.tooltip-button:hover{
+    transform:scale(1.1);
+}
+
+.block-border-mobile{
+    display: none;
+}
+
+/*АДАПТИВНОСТЬ*/
+@media (max-width: 1800px){
+    .header-container{
+        padding: 56px 304px 19px;
+    }
+}
+
+@media (max-width: 1650px){
+    .header-container{
+        padding: 56px 235px 19px;
+    }
+}
+
+@media (max-width: 1560px){
+    .header-container{
+        padding: 56px 157px 19px;
+    }
+    .button-banner-quote{
+        margin-left: 120px;
+    }
+    .footer{
+        padding: 48px 249px 30px;
+    }
+}
+
+@media (max-width: 1440px){
+    .heading-banner-quote::after{
+        inset: -19% 88%;
+    }
+
+    .button-banner-quote{
+        font-size: 15px;
+        margin-left: 68px;
+        padding: 29px 36px 28px 92px;
+    }
+}
+
+@media (max-width: 1310px){
+    .banner-quote{
+        padding-left: 200px;
+    }
+}
+
+@media (max-width: 1265px){
+    .header-container{
+        padding: 56px 120px 19px;
+    }
+    .footer{
+        padding: 48px 50px 30px;
+    }
+}
+
+@media (max-width: 1162px){
+    .header-container{
+        padding: 56px 39px 19px;
+    }
+    .banner-quote{
+        padding-left: 150px;
+    }
+}
+
+@media (max-width: 1090px){
+    .header-container{
+        padding: 56px 107px 19px;
+    }
+    .menu-list{
+        gap: 28px;
+    }
+
+    .menu-list-items-link{
+        font-size: 10px;
+    }
+    .icon{
+        width: 25px;
+        height: 25px;
+    }
+
+   .banner-quote{
+        padding-left: 116px;
+    }
+    .heading-banner-quote{
+        font-size: 46px;
+    }
+    .heading-banner-quote::after{
+        width: 245px;
+        height: 200px;
+        inset: -19% 86%;
+    }
+    .container-logo{
+        width: 147px;
+    }
+    .button-banner-quote{
+        margin-left: 31px;
+    }
+    .logo-image{
+        width: 147px;
+    }
+}
+
+@media (max-width: 928px){
+   .heading-banner-quote{
+        font-size: 33px;
+        margin-left: 9px;
+    }
+    .button-banner-quote{
+        font-size: 12px;
+        margin-left: 68px;
+        padding: 19px 27px 19px 84px;
+    }
+}
+
+@media (max-width: 850px){
+    .header-container{
+        padding: 56px 36px 19px;
+    }
+    .footer{
+        padding: 48px 13px 30px;
+    }
+}
+
+@media (max-width: 791px){
+    .banner-quote{
+        padding: 255px 373px 100px 57px;
+    }
+}
+
+.gallery-photo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.gallery-photo-title {
+    background-image: url(../images/BG-gallery-list.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    width: 90%;
+    max-width: 599px;
+    height: auto;
+    min-height: 60px;
+    padding: 15px 20px 0;
+    margin: 0 auto 40px;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+    text-transform: uppercase;
+    box-sizing: border-box;
+}
+
+
+@media (max-width: 1023px) and (min-width: 768px) {
+    .container-gallery,
+    .container-gallery-continuation {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .banner-quote{
+        padding: 0 0 0 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        padding-top: 105px;
+    }
+    .button-banner-quote{
+        margin: 0;
+    }
+    .heading-banner-quote{
+        margin: 0;
+        text-align: center;
+        font-size: 42px;
+    }
+    .heading-banner-quote::after{
+        background-image: none;
+    }
+    .container-gallery,
+    .container-gallery-continuation {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery-photo2023{
+        padding: 45px 80px 69px
+    }
+    .footer{
+        padding: 48px 190px 30px;
+    }
+    .contacts{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+    .footer-logo{
+        grid-column: 1/3;
+        grid-row: 1/2;
+        justify-self: center;
+        align-self: center;
+    }
+    .footer-menu-1{
+        grid-column: 1/2;
+        grid-row: 2/3;
+        padding-bottom: 30px;
+    }
+    .footer-menu-2{
+        grid-column: 2/3;
+        grid-row: 2/3;
+        padding-bottom: 30px;
+    }
+    .social{
+        grid-column: 1/2;
+        grid-row: 3/4;
+        justify-self: start;
+        align-self: start;
+        text-align: left;
+        padding-top: 30px;
+
+    }
+
+    .block-border-mobile{
+        display: block;
+        grid-column: 1/3;
+        grid-row: 3/4;
+        height: 1px;
+    }
+    .footer-contacts-social{
+        grid-column: 2/3;
+        grid-row: 3/4;
+        justify-self: start;
+        align-self: start;
+        text-align: left;
+        padding-top: 30px;
+    }
+
+    .contacts-mobile-link{
+        font-size: 17px;
+    }
+    .footer-icon-social-contacts-list{
+        justify-self: start;
+    }
+    .dop-info{
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        text-wrap: nowrap;
+    }
+}
+
+@media (max-width: 710px) {
+    .menu-list-items-link{
+        font-size: 6px;
+    }
+
+    .logo-image{
+        transform: scale(0.9);
+    }
+    .icon{
+        width: 18px;
+        height: 18px;
+    }
+    .contacts-mobile-link{
+        font-size: 14px;
+    }
+    .footer{
+        padding: 48px 164px 30px;
+    }
+}
+
+@media (max-width: 622px){
+    .footer {
+    padding: 48px 115px 30px;
+    }
+}
+
+@media (max-width: 561px){
+    .header-container{
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: 1fr;
+    }
+    .navigation{
+        grid-column: 5/6;
+        grid-row: 1/2;
+    }
+    .basket-button{
+        grid-column: 4/5;
+        grid-row: 1/2;
+    }
+    .icon{
+        width: 31px;
+        height: 31px;
+    }
+    .menu-list-items:not(:first-child){
+        display: none;
+    }
+
+    .gallery-photo2023{
+        padding: 32px 15px 138px;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .gallery-photo2022{
+        padding: 0 15px 32px;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .image-item1{
+        grid-column: 1/2;
+        grid-row: 1/3;
+    }
+    .image-item2{
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+
+    .image-item3{
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+
+    .image-item4{
+        grid-column: 2/3;
+        grid-row: 2/4;
+    }
+
+    .image-item5{
+        display: none;
+    }
+
+    .image-item6{
+        display: none;
+    }
+
+    .image-item7{
+        grid-column: 1/2;
+        grid-row: 4/6;
+    }
+
+    .image-item8{
+        grid-column: 1/2;
+        grid-row: 6/7;
+    }
+
+    .image-item9{
+        grid-column: 2/3;
+        grid-row: 4/5;
+    }
+
+    .image-item10{
+        grid-column: 2/3;
+        grid-row: 5/7;
+    }
+
+    .image-item11{
+        grid-column: 1/2;
+        grid-row: 1/3;
+    }
+    .image-item12{
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+
+    .image-item13{
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+
+    .image-item14{
+        grid-column: 2/3;
+        grid-row: 2/4;
+    }
+
+    .image-item15{
+        display: none;
+    }
+
+    .image-item16{
+        display: none;
+    }
+
+    .image-item17{
+        grid-column: 1/2;
+        grid-row: 4/6;
+    }
+
+    .image-item18{
+        grid-column: 1/2;
+        grid-row: 6/7;
+    }
+
+    .image-item19{
+        grid-column: 2/3;
+        grid-row: 4/5;
+    }
+
+    .image-item20{
+        grid-column: 2/3;
+        grid-row: 5/7;
+    }
+    .heading-banner-quote{
+        font-size: 32px;
+        text-wrap: wrap;
+    }
+    .gallery-photo-title{
+        font-size: 25px;
+    }
+    .footer-menu-list,
+    .footer-list-social,
+    .footer-contacts-social,
+    .text-dop-info,
+    .link-dop-info{
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 484px) {
+    .footer{
+        padding: 48px 72px 30px;
+    }
+}
+
+@media (max-width: 400px){
+    .footer{
+        padding: 48px 40px 30px;
+    }
+    .heading-banner-quote{
+        font-size: 27px;
+    }
+    .dop-info{
+        font-size: 10px;
+    }
+} 
+
+@media (max-width: 376px){
+    .header{
+        min-height: 146px;
+    }
+    .header-container{
+        padding: 25px 16px 9px;
+        justify-content: start;
+        align-items: start;
+    }
+
+    .gallery-photo-title{
+        font-size: 24px;;
+    }
+    .button-banner-quote{
+        font-size: 14px;
+    }
+    .footer{
+        padding: 64px 16px 23px;
+    }
+}
+
+/* ================================
+   📱 АДАПТИВ ВНУТРЕННЕЙ ШАПКИ
+================================ */
+
+@media (max-width: 768px) {
+
+  .header {
+    min-height: 180px;
+  }
+
+  .header-container {
+    padding: 25px 20px;
+  }
+
+  .overlay {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 375px) {
+
+  .header {
+    min-height: 150px;
+  }
+
+  .overlay h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+}

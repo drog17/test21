@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Программа Asana Festival</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/photo.css">
+    <link rel="stylesheet" href="./styles/article-pgmlnner-nrainerlnner-style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/script.js"></script>
+</head>
+<body>
+    <header class="header mb">
+        <div class="overlay"></div>
+        <div class="header-container">
+            <div class="container-logo">
+                <img class="logo-image" alt="Логотип ASANA" src="./images/logotip.svg">
+            </div>
+            <nav class="navigation">
+                <ul class="menu-list">
+                    <li class="menu-list-items">
+                        <button type="button" class="menu-button" aria-label="Открыть меню">
+                            <img class="icon menu-icon" src="./images/ticket 1.svg" alt="Меню">
+                        </button>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="menu-list-items-link" href="./programma.html" target="_blank">
+                          Программа
+                        </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="menu-list-items-link" href="index.html#place" target="_blank">
+                            Место
+                        </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="menu-list-items-link" href="index.html#reviews" target="_blank">
+                            Отзывы
+                        </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="menu-list-items-link" href="index.html#articles" target="_blank">
+                            Статьи
+                        </a>
+                    </li>
+                    <li class="menu-list-items">
+                        <a class="menu-list-items-link" href="index.html#video" target="_blank">
+                            Видео
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <button type="submit" class="basket-button">
+                <img class="icon basket-icon" src="./images/ticket.svg" alt="Корзина">
+                <div class="tooltip-block-tickets">
+                    <div class="type-tickets">``
+                        <div class="tickets">
+                            <img class="tickets-image" src="./images/woman 1.svg">
+                            <p class="tickets-text"><span class="bold">Взрослый unity</span><br>1 шт. 2 500₽</p>
+                        </div>
+                        <div class="block-border"></div>
+                        <div class="tickets">
+                            <img class="tickets-image" src="./images/Group 18.svg">
+                            <p class="tickets-text"><span class="bold">Детский до 5 лет</span><br> 1 шт. 2 500₽</p>
+                        </div>
+                        <div class="block-border"></div>
+                    </div>
+                    <div class="container-amount">
+                        <p class="amount"><span class="right">Сумма:</span><span class="bold">5 000₽</span></p>
+                        <p class="amount"><span class="right">Сумма:</span><span class="bold">5 000₽</span></p>
+                    </div>
+                    <a class="tooltip-button">
+                        Посмотреть корзину
+                    </a>
+                </div>
+            </button>
+        </div>
+        <div class="header-info info-llner">         
+            <p class="baza-info-text text-llner">концерт</p>
+            <p class="mini-info-text name-llner">Gyan Saltus</p>
+            <a class="link-card llner" href="" target="_blank">
+                <button class="button-link-card button-llner">Главная сцена</button>
+            </a>
+        </div>
+        <dialog class="dialog" id="dialog-id1">
+            <form method="dialog">
+                <button class="close-button" type="submit" onclick="window['dialog-id1'].close()">
+                    <span class="visually-hidden">Закрыть окно</span>
+                </button>
+            </form>
+            <div class="container-frame">   
+                <div class="frame26">
+                    <ul class="frame-list">
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="programma.html" target="_blank">
+                                Программа
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="index.html#place" target="_blank">
+                                Место
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="index.html#reviews" target="_blank">
+                                Отзывы
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="index.html#article" target="_blank">
+                                Статьи
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="index.html#video" target="_blank">
+                                Видео
+                            </a>
+                        </li>
+                    </ul>
+                </div>   
+                <div class="block-border"></div>   
+                <div class="frame">
+                    <ul class="frame-list">
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="photo.html" target="_blank">
+                                Фотографии
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="#" target="_blank">
+                                Волонтерам
+                            </a>
+                        </li>
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="#" target="_blank">
+                                Торговым точкам
+                            </a>
+                        </li>
+                    </ul>
+                </div>   
+                <div class="block-border"></div>   
+                <div class="frame28">
+                    <ul class="frame-list">
+                        <li class="frame-list-item">
+                            <a class="frame-link" href="index.html#tickets-block"  target="_blank">
+                                Билеты
+                            </a>
+                        </li>
+                    </ul>
+                </div> 
+                <div class="frame29">
+                    <a class="contacts-mobile-link" href="tel:+7(918) 4-333-108">+7(918) 4-333-108</a>
+                    <a class="contacts-email-link" href="mail:pochta@asanafest.ru">pochta@asanafest.ru</a>
+                    <ul class="frame29-massenger-list-icon">
+                        <li class="frame29-list-item">
+                            <a class="frame29-link">
+                                <img class="frame29-image" src="./images/Group 169.svg" alt="Вайбер">
+                            </a>
+                        </li>
+                        <li class="frame29-list-item">
+                            <a class="frame29-link" href="">
+                                <img class="frame29-image" src="./images/Group 170.svg" alt="Телеграмм">
+                            </a>
+                        </li>
+                        <li class="frame29-list-item">
+                            <a class="frame29-link" href="">
+                                <img class="frame29-image" src="./images/Group 171.svg" alt="Вотсапп">
+                            </a>
+                        </li>
+                        <li class="frame29-list-item">
+                            <a class="frame29-link" href="">
+                                <img class="frame29-image" src="./images/ВК.svg" alt="ВК">
+                            </a>
+                        </li>
+                        <li class="frame29-list-item">
+                            <a class="frame29-link" href="">
+                                <img class="frame29-image" src="./images/Group 92.svg" alt="Инстаграмм">
+                            </a>
+                        </li>
+                    </ul>
+                </div> 
+            </div>       
+        </dialog>
+        <dialog class="mobile-menu-dialog" id="mobile-menu">
+            <div class="mobile-menu-content">
+                <button class="mobile-menu-close" aria-label="Закрыть меню">
+                    ×
+                </button>
+
+                <nav class="mobile-menu-nav">
+                    <ul class="mobile-menu-list">
+                        <li>
+                            <a href="programma.html" target="_blank" onclick="document.getElementById('mobile-menu').close()">Программа</a>
+                        </li>
+                        <li>
+                            <a href="index.html#place" target="_blank" onclick="document.getElementById('mobile-menu').close()">Место</a>
+                        </li>
+                        <li>
+                            <a href="index.html#reviews" target="_blank"  onclick="document.getElementById('mobile-menu').close()">Отзывы</a>
+                        </li>
+                        <li>
+                            <a href="article.html" target="_blank" onclick="document.getElementById('mobile-menu').close()">Статьи</a>
+                        </li>
+                        <li>
+                            <a href="index.html#video" target="_blank"  onclick="document.getElementById('mobile-menu').close()">Видео</a>
+                        </li>
+                        <li>
+                            <a href="photo.html" target="_blank" onclick="document.getElementById('mobile-menu').close()">Фотографии</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="mobile-menu-bottom">
+                    <ul class="mobile-menu-bottom-list">
+                        <li>
+                            <a href="#" target="_blank" onclick="document.getElementById('mobile-menu').close()">Волонтёрам</a>
+                        </li>
+                        <li>
+                            <a href="#" target="_blank" onclick="document.getElementById('mobile-menu').close()">Торговым точкам</a>
+                        </li>
+                        <li>
+                            <a href="index.html#tickets-block" target="_blank" onclick="document.getElementById('mobile-menu').close()">Билеты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </dialog>
+        <div class="cover cover-llner">
+            <img class="image-cover image-cover-llner" src="./images/Mask group (10).png">
+        </div>
+    </header>
+    <main class="main">
+        <section class="content-section article-text content-lnner">
+            <div class="article-card-content">
+                <div class="content-container">
+                    <p class="content-text">
+                        Отвечает Екатерина Дуденкова: " Всем нам так хочется быть здоровыми, счастливыми, радостными, любящими и любимыми, успешными и сопричастными к чему-то большому, доброму и стоящему, быть частью целого, быть частью мира и чувствовать свою ценность. Ты замечаешь как много в наше время ищущих людей, ищущих новые ориентиры, ищущих себя. Как много сейчас информации и эзотерических веяний, шаманов, целителей, гуру, психологов, коучей, тренеров, мастеров, туров, фестивалей, ретритов, семинаров и тренингов. Почему ? Для чего? Для кого? Все говорят ведь об одном, все учат одному под разными соусами — все заставляют ответить на вопросы внутри тебя:
+                    </p>
+                    <p class="content-text">
+                        Кто я? </br>
+                        Куда я иду? </br>
+                        Зачем иду? </br>
+                        Что реально я из себя представляю сейчас? </br>
+                        Где во все этих шаблонах я? </br>
+                        Что я оставлю после себя? </br>
+                        Что я сейчас транслирую в мир? </br>
+                        Какие знания я даю своим детям? Что я оставлю им? </br>
+                        Ради чего я делаю все что делаю?  Чего я действительно хочу? </br>
+                        Как я живу? Как отношусь к планете? К себе? К своей жизни? </br>
+                        Умею ли я вообще любить и знаю ли я что это значит? </br>
+                        Люблю ли я себя?  Ценю, благодарю?  А своих близких? </br>
+                        А что для меня свобода?  А что для меня счастье?</br>
+                    </p>
+                    <p class="content-text">
+                        Этот список огромен. Мы блуждаем, у нас нет времени на эти вопросы, на себя и свое развитие, мы в гонке, в страданиях, в болезнях, в путанице и непонимании.
+                    </p>
+                </div>
+                <div class="content-image-container">
+                    <img class="image-content" src="./images/Pic (2).png">
+                </div>
+            </div>
+            <div class="article-card-content">
+                <div class="content-container order-gap">
+                    <p class="content-text">
+                        Asana Festival о том, как и что ответить на эти вопросы, о том как жить в согласии с тем обществом, в котором живёшь и в том, как стать творцом своей жизни, т.е. нести ответственность за здоровье тела, образ мышления, свои реальные действия и их влияние на мир вокруг. 
+                    </p>
+                    <p class="content-text">
+                        Переживание духовного опыта — это не что-то новое и мистическое, это очень естественное чувство сопричастности и единения со всем миром. Это то, что чувствуют дети, живущие в моменте, это то о чем забывают взрослые и потом ищут его снова и снова, потеряв это чувство в бесчисленных рамках, догмах, концепциях и шаблонах.                </p>
+
+                    </p>
+                    <p class="content-text">
+                        Истинная духовность — это чувство радости, благодарности и любви в реальном времени, с реальными людьми, особенно в той точке, из которой иногда хочется бежать. В наше время есть множество инструментов, чтобы снова прийти к этому чувству и так много лабиринтов различных духовных школ и наставников, что в них очень легко заблудиться и надолго зайти не туда.
+                    </p>
+                    <p class="content-text">
+                        Уникальность фестиваля Asana Festival — это наличие таких инструментов, которы дают лишь проживание реального опыта, который отражает только то, что уже есть внутри тебя. Ты двигаешься, танцуешь, поешь, рисуешь, творишь, восхищаешься, вдохновляешься общением, обнимаешься, радуешься, иногда тебе больно, страшно или печально. Ты чувствуешь в себе лучшее или отпускаешь то, что явно требует выхода. Ты концентрированно чувствуешь жизнь через красоту сотворчества. Ты переживаешь её всем своим существом, без анализа ума и наступает момент, когда щелк, и на секунду ты почувствовал себя целым, соединённым с душой, телом, умом, с людьми вокруг, с планетой. Ты вернулся к себе и своему естеству. Это оно. То, что ты ищешь. Простое открытое чувство радости от самой жизни. В этот момент твое сознание трансформируется.                </p>
+                </div>
+            </div>
+        </section>
+        <section class="articles" id="articles">
+            <h3 class="title-block-site article-heading">Смотрите также:</h3>
+        <!--Слайдер Slick-->
+            <div class=wrapper>
+                <div class="slider slider-articles slider-artkls">
+                    <div class="slider_item">
+                        <a class="link-article-card">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/Mask group (6).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                    <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/Mask group (6).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                    <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (3).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">О дыхальных практиках в йоге – что такое пранаяма?</h4>
+                                    <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли помните. Мы напомним вам. Это был вдох....</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (4).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                    <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была создана для оздоровления и гармонизации в физическом...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (4).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                    <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была создана для оздоровления и гармонизации в физическом...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+
+
+        <!--Дублирование карточек-->
+                    <div class="slider_item">
+                        <a class="link-article-card">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/Mask group (6).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                    <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/Mask group (6).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Почему стоит посетить йога-тур в турцию?</h4>
+                                    <p class="text-article-card">Йога-тур в Турции это встреча закатов и рассветов с йогой, увлекательная поездка в одну из самых красивых стран...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (3).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">О дыхальных практиках в йоге – что такое пранаяма?</h4>
+                                    <p class="text-article-card">Что вы сделали, впервые появившись на свет? Вряд ли помните. Мы напомним вам. Это был вдох....</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (4).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                    <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была создана для оздоровления и гармонизации в физическом...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                    <div class="slider_item">
+                        <a class="link-article-card" href="">
+                            <article class="article-card">
+                                <img class="image-card" src="./images/фото (4).png">
+                                <div class="container-card-text-articl">
+                                    <h4 class="title-article-card">Какую одежду выбрать для практики йоги?</h4>
+                                    <p class="text-article-card">Как мы знаем, йога – это целая наука, которая была создана для оздоровления и гармонизации в физическом...</p>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                </div>
+
+                <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+                <script src="./js/slick.min.js"></script>
+                <script src="./js/sсript.js"></script>
+            </div>
+        </section>
+        <section class="banner-quote">
+            <h2 class="heading-banner-quote"><span class="bg-quote">Помни</span>, лучшая <span class="no-wrap">асана - улыбасана</span> и обнимасана!</h2>
+            <a class="link-banner-quote" href="index.html#tickets-block" target="_blank">
+                <button class="button button-banner-quote">
+                    Купить билет
+                </button>
+            </a>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="contacts">
+            <div class="footer-logo">
+                <img class="footerlogo-image" alt="Логотип компании" src="./images/Logo (1).svg"> 
+            </div>
+            <div class="footer-menu-1">
+                <ul class="footer-menu-list">
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="programma.html" target="_blank">
+                          Программа
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="index.html#place" target="_blank">
+                            Место
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="index.html#reviews" target="_blank">
+                            Отзывы
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="article.html" target="_blank">
+                            Статьи
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="index.html#video" target="_blank">
+                            Видео
+                        </a>
+                    </li>
+                </ul>
+            </div> 
+            <div class="footer-menu-2">
+                <ul class="footer-menu-list">
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="photo.html" target="_blank">
+                          Фотографии
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="#" target="_blank">
+                            Волонтерам
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="#" target="_blank">
+                            Торговым точкам
+                        </a>
+                    </li>
+                    <li class="footer-menu-list-items">
+                        <a class="footer-menu-list-items-link" href="index.html#tickets-block" target="_blank">
+                            Билеты
+                        </a>
+                    </li>
+                </ul>
+            </div> 
+            <div class="social">
+                <ul class="footer-list-social">
+                    <li class="footer-menu-list-social">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social" alt="Телеграмм" src="./images/Group 170.svg">
+                        </a>
+                        <p class="footer-text-social">/asanafest</p>
+                    </li>
+                    <li class="footer-menu-list-social">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social" alt="ВК" src="./images/ВК.svg">
+                        </a>
+                        <p class="footer-text-social">/asanafest</p>
+                    </li>
+                    <li class="footer-menu-list-social">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social" alt="Инстаграмм" src="./images/Group 92.svg">
+                        </a>
+                        <p class="footer-text-social">/asanafest</p>
+                    </li>
+                </ul>
+            </div> 
+            <div class="block-border block-border-mobile"></div>
+            <div class="footer-contacts-social">
+                <div class="contacts-footer">
+                    <a class="contacts-mobile-link" href="tel:+7(918) 4-333-108">+7(918) 4-333-108</a>
+                    <a class="contacts-email-link" href="mail:pochta@asanafest.ru">pochta@asanafest.ru</a>
+                    <p class="contacts-text-footer">Напишите нам в мессенджер:</p>
+                </div>
+                <div class="footer-icon-social-contacts">
+                    <ul class="footer-icon-social-contacts-list">
+                    <li class="footer-icon-social-contacts-list-item">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social-contacts-image" alt="Телеграмм" src="./images/Group 170.svg">
+                        </a>
+                    </li>
+                    <li class="footer-icon-social-contacts-list-item">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social-contacts-image" alt="Вотсапп" src="./images/wh.svg">
+                        </a>
+                    </li>
+                    <li class="footer-icon-social-contacts-list-item">
+                        <a class="footer-menu-list-social-link" href="">
+                            <img class="footer-icon-social-contacts-image" alt="ВК" src="./images/vk-v2 1.svg">
+                        </a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </div>
+        <div class="block-border"></div>
+        <div class="dop-info">
+            <p class="text-dop-info">© 2017-2023 Asana Festival</p>
+            <a class="link-dop-info" href="">Политика обработки персональных данных</a>
+        </div>
+    </footer>
+</body>
+</html>
+</body>
+</html>
+   
