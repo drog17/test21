@@ -5240,7 +5240,7 @@ select {
     .form-subscription {
         left: 50%;
         transform: translateX(-50%);
-        top: 70px;
+        top: 50px;
         width: 100%;
         border-radius: 20px;
     }
@@ -5291,9 +5291,18 @@ select {
         flex-direction: column;
     }
 
+    .footer_menu{
+        gap: 50px;
+    }
+
     .contacts {
+        gap: 70px;
+        padding: 0 5%;
         display: flex;
         flex-direction: column;
+    }
+    .footer_social{
+        gap: 30px;
     }
 
 }
